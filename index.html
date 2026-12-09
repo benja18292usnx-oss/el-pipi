@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contenedores El Pipi | Volquetes y contenedores en Santa Clara del Mar</title>
+<meta name="description" content="Alquiler de contenedores y volquetes, minipala, venta de tierra y excavaciones en Santa Clara del Mar y alrededores. Pedí por WhatsApp.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Paleta blanco y negro: fondo #FFFFFF · tinta #0A0A0A (los grises son la misma tinta con transparencia).
+   Los grises son la misma tinta con transparencia. El rojo de los contenedores solo aparece en las fotos reales. */
+:root{
+  --bg:#FFFFFF; --ink:#0A0A0A; --acc:#0A0A0A;
+  --ink-70:rgba(10,10,10,.72); --ink-12:rgba(10,10,10,.12); --ink-06:rgba(10,10,10,.05);
+  --r:18px; --wrap:1120px;
+  --f-head:"Barlow Condensed","Arial Narrow",Impact,system-ui,sans-serif;
+  --f-body:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-head);line-height:1.02;margin:0;letter-spacing:.2px;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,11.5vw,5.4rem);font-weight:800}
+h2{font-size:clamp(2.1rem,8vw,3.4rem);font-weight:800}
+h3{font-size:1.55rem;font-weight:700}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+section{padding:64px 0;position:relative}
+.eyebrow{display:inline-block;font:700 .85rem/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--bg);padding:7px 10px;border-radius:6px;margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--ink-70);max-width:56ch}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px rgba(10,10,10,.3)}
+
+/* Header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(250,250,246,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--ink-12)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font:800 1.45rem/1 var(--f-head);text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:8px;letter-spacing:.5px}
+.brand i{display:inline-block;width:14px;height:14px;background:var(--ink);border:2px solid var(--ink);transform:rotate(45deg)}
+nav.main{display:none;gap:26px}
+nav.main a{text-decoration:none;font-weight:600;font-size:.98rem;padding:6px 0;border-bottom:3px solid transparent}
+nav.main a:hover{border-bottom-color:var(--ink)}
+.burger{width:44px;height:44px;border:2px solid var(--ink);background:transparent;border-radius:10px;display:grid;place-content:center;gap:5px;cursor:pointer}
+.burger span{display:block;width:20px;height:2.5px;background:var(--ink);border-radius:2px;transition:.2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+#menu{display:none;position:absolute;left:0;right:0;top:60px;background:var(--bg);border-bottom:1px solid var(--ink-12);padding:8px 20px 18px}
+#menu.open{display:block}
+#menu a{display:block;padding:14px 0;border-bottom:1px solid var(--ink-12);text-decoration:none;font-weight:600;font-size:1.1rem}
+@media(min-width:860px){nav.main{display:flex}.burger,#menu{display:none!important}}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 24px;border-radius:12px;font:700 1.02rem/1.1 var(--f-body);text-decoration:none;border:2px solid var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn-acc{background:var(--ink);color:var(--bg);box-shadow:4px 4px 0 rgba(10,10,10,.35);outline:2px solid var(--bg);outline-offset:-4px}
+.btn-acc:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(10,10,10,.45)}
+.btn-acc:active{transform:translate(2px,2px);box-shadow:1px 1px 0 rgba(10,10,10,.35)}
+.btn-acc.on-dark{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.btn-line{background:var(--bg);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--bg)}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btns .btn{flex:1 1 220px}
+
+/* Hero */
+#inicio{padding:36px 0 56px;background:
+  radial-gradient(circle at 1px 1px,var(--ink-12) 1px,transparent 1.4px) 0 0/22px 22px}
+.hero-grid{display:grid;gap:26px;align-items:center}
+.hero-copy h1 em{font-style:normal;display:inline-block;background:var(--ink);color:var(--bg);padding:.02em .16em .08em;margin-top:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.chips li{font-size:.9rem;font-weight:600;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;background:var(--bg)}
+.hero-3d{position:relative;height:280px;display:grid;place-items:center;perspective:900px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.hero-3d:active{cursor:grabbing}
+.hero-3d .hint{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:.85rem;font-weight:600;color:var(--ink-70)}
+.hero-3d .shadow{position:absolute;bottom:58px;left:50%;width:240px;height:36px;margin-left:-120px;background:radial-gradient(ellipse,rgba(10,10,10,.28),transparent 68%)}
+#skip3d{position:relative;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-18deg) rotateY(-32deg) scale(.82);margin-top:-30px}
+#skip3d .f{position:absolute;left:0;top:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.pk-model .f.lbl{font-size:64px}
+.pk-model .f{position:absolute;left:0;top:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.f.o{background:var(--ink)}
+.f.i{background:#33373c}
+.f.o.front,.f.o.back{background:linear-gradient(180deg,var(--ink) 0 78%,var(--bg) 78% 88%,var(--ink) 88%)}
+.f.lbl{display:grid;place-items:center;font:800 40px/1 var(--f-head);color:var(--bg);letter-spacing:2px}
+@media(min-width:860px){
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:40px}
+  .hero-3d{height:420px}
+  #skip3d{transform:rotateX(-18deg) rotateY(-32deg) scale(1.25)}
+}
+.hero-photo{margin:34px auto 0;max-width:800px;border-radius:var(--r);overflow:hidden;border:2px solid var(--ink);position:relative;box-shadow:8px 8px 0 var(--ink);background:var(--ink)}
+.hero-photo img{width:100%;aspect-ratio:2.1/1;object-fit:cover;object-position:35% 40%;transform:scale(1.12)}
+@media(min-width:640px){.hero-photo img{aspect-ratio:2.6/1}}
+.tag{position:absolute;left:10px;bottom:10px;background:var(--bg);border:2px solid var(--ink);font-size:.8rem;font-weight:700;padding:4px 9px;border-radius:6px;line-height:1.2;max-width:calc(100% - 20px)}
+.tag.ill{background:var(--ink);color:var(--bg)}
+
+/* Servicios */
+.cards{display:grid;gap:18px;margin-top:30px;grid-template-columns:1fr}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.cards{grid-template-columns:repeat(3,1fr)}}
+.tilt{perspective:800px}
+.card{position:relative;background:#fff;border:2px solid var(--ink);border-radius:var(--r);padding:22px;height:100%;transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .25s;will-change:transform;box-shadow:0 0 0 var(--ink)}
+.card.on{transition:none;box-shadow:6px 8px 0 var(--ink)}
+.card .ico{width:54px;height:54px;border-radius:14px;background:var(--ink);border:2px solid var(--ink);display:grid;place-items:center;margin-bottom:14px;transform:translateZ(30px)}
+.card .ico svg{stroke:#FFFFFF}
+.size svg path{fill:#0A0A0A !important;stroke:#0A0A0A}
+.card h3{transform:translateZ(22px);margin-bottom:8px}
+.card p,.card ul{transform:translateZ(10px)}
+.card ul{padding-left:18px;margin:0 0 .8em;color:var(--ink-70)}
+.card .thumb{border-radius:12px;overflow:hidden;border:2px solid var(--ink);margin:0 0 14px;position:relative;transform:translateZ(18px)}
+.card .thumb img{width:100%;height:150px;object-fit:cover}
+.falta{display:inline-block;background:var(--bg);color:var(--ink);border:1.5px dashed var(--ink);border-radius:6px;padding:1px 7px;font-weight:700;font-size:.88em;line-height:1.5}
+
+/* Banda parallax */
+.band{padding:0;overflow:hidden;background:var(--ink);color:var(--bg)}
+.band .bg{position:absolute;inset:-12% 0;background:center/cover no-repeat;opacity:.55;will-change:transform}
+.band .wrap{position:relative;padding-top:78px;padding-bottom:78px}
+.band h2{max-width:14ch}
+.band p{max-width:46ch;color:rgba(250,250,246,.86)}
+.band .tag{position:absolute;right:14px;bottom:12px;left:auto}
+
+/* Precios */
+.sizes{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 8px}
+.size{display:flex;align-items:flex-end;gap:12px;border:2px solid var(--ink);border-radius:14px;padding:12px 16px;background:#fff;flex:1 1 140px}
+.size svg{flex:none}
+.size b{font:800 1.5rem/1 var(--f-head);display:block;text-transform:uppercase}
+.size span{font-size:.9rem;color:var(--ink-70)}
+.tiers{display:grid;gap:18px;margin-top:22px}
+@media(min-width:820px){.tiers{grid-template-columns:repeat(3,1fr)}}
+.tier{background:#fff;border:2px solid var(--ink);border-radius:var(--r);padding:22px;height:100%}
+.tier.t1{background:var(--ink);color:var(--bg)}
+.tier.t1 small{color:rgba(255,255,255,.85)}
+.tier.t1 .zones a{background:var(--ink);color:var(--bg);border-color:var(--bg)}
+.tier.t1 .zones a:hover{background:var(--bg);color:var(--ink)}
+.tier.t1 .eyebrow{background:var(--bg);color:var(--ink)}
+.tier .price{font:800 clamp(2.4rem,9vw,3.2rem)/1 var(--f-head);display:block;margin:4px 0 2px}
+.tier small{display:block;font-weight:600;margin-bottom:12px}
+.zones{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.zones a{display:inline-block;padding:8px 12px;border:2px solid var(--ink);border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;background:var(--bg);min-height:40px}
+.zones a:hover{background:var(--ink);color:var(--bg)}
+.note{font-size:.92rem;color:var(--ink-70);margin-top:16px}
+
+/* Cómo pedir */
+.how{display:grid;gap:30px;align-items:start}
+@media(min-width:900px){.how{grid-template-columns:1.2fr .8fr}}
+.steps{counter-reset:s;list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.steps li{counter-increment:s;position:relative;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px 14px 64px}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);border:2px solid var(--ink);display:grid;place-items:center;font:800 1.2rem/1 var(--f-head)}
+.rules{background:var(--ink);color:var(--bg);border-radius:var(--r);padding:24px;margin-top:22px}
+.rules h3{color:var(--bg);margin-bottom:10px}
+.rules ul{margin:0;padding-left:20px}
+.rules li{margin-bottom:6px}
+.illus{position:relative;border-radius:var(--r);overflow:hidden;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);max-width:420px;margin:0 auto}
+.illus img{width:100%;height:100%;max-height:520px;object-fit:cover}
+
+/* Galería */
+.gal{display:grid;gap:16px;margin-top:28px;grid-template-columns:1fr 1fr}
+@media(min-width:860px){.gal{grid-template-columns:repeat(3,1fr);gap:20px}}
+.gal button{all:unset;display:block;cursor:zoom-in;height:100%}
+.shot{position:relative;border-radius:14px;overflow:hidden;border:2px solid var(--ink);background:var(--ink);height:100%;aspect-ratio:1/1;transform-style:preserve-3d}
+.shot.wide{grid-column:span 2;aspect-ratio:auto}
+@media(min-width:860px){.shot.wide{aspect-ratio:2/1}}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:.82rem;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(10,10,10,.88))}
+.gal .tilt{height:100%}
+.gal .wide-wrap{grid-column:span 2}
+dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:92vh;overflow:visible}
+dialog::backdrop{background:rgba(10,10,10,.86)}
+dialog img{max-width:94vw;max-height:80vh;border:3px solid var(--bg);border-radius:10px;background:var(--ink);margin:0 auto}
+dialog p{color:#fff;text-align:center;margin:10px 0 0;font-size:.95rem}
+dialog .x{position:absolute;right:-6px;top:-18px;width:44px;height:44px;border-radius:50%;border:2px solid var(--bg);background:var(--ink);color:var(--bg);font:700 1.3rem/1 var(--f-body);cursor:pointer}
+
+/* Contacto */
+.contact{display:grid;gap:26px}
+@media(min-width:900px){.contact{grid-template-columns:.9fr 1.1fr}}
+.list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.list li{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px}
+.list b{display:block;font:700 .78rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-70);margin-bottom:6px}
+.list a{font-weight:600;word-break:break-word}
+.map{align-self:start;height:520px;border:2px solid var(--ink);border-radius:var(--r);overflow:hidden;background:var(--ink-06);box-shadow:8px 8px 0 var(--ink)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+footer{background:var(--ink);color:rgba(250,250,246,.86);padding:34px 0 110px;font-size:.9rem}
+footer a{color:var(--bg);text-decoration:underline}
+footer small{display:block;margin-top:12px;opacity:.85;line-height:1.5}
+
+/* WhatsApp fijo */
+.wa{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;border:2px solid var(--bg);border-radius:999px;padding:8px 18px 8px 8px;box-shadow:0 6px 18px rgba(10,10,10,.35);min-height:56px}
+.wa svg{width:40px;height:40px;background:var(--bg);border-radius:50%;padding:8px;flex:none}
+.wa::after{content:"";position:absolute;inset:-6px;border-radius:999px;border:2px solid var(--ink);opacity:0;animation:ping 2.6s ease-out infinite}
+@keyframes ping{0%{opacity:.8;transform:scale(.96)}70%,100%{opacity:0;transform:scale(1.12)}}
+.wa span small{display:block;font-weight:500;font-size:.78rem;opacity:.85;line-height:1.1}
+@media(max-width:380px){.wa span small{display:none}}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.js-off .rv{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .wa::after{animation:none}
+  .card,.card.on{transition:none}
+}
+
+/* Selector de contenedores 3D */
+.picker{margin:30px 0 0;display:grid;gap:16px}
+.pk-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pk{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;min-height:170px;padding:6px 4px 12px;border:2px solid var(--ink);border-radius:16px;background:var(--bg);color:var(--ink);font-family:var(--f-body);cursor:pointer;transition:opacity .3s,box-shadow .25s,transform .25s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.pk:hover{box-shadow:3px 3px 0 var(--ink)}
+.pk[aria-checked="true"]{box-shadow:5px 5px 0 var(--ink);outline:3px solid var(--ink);outline-offset:-5px}
+.picker.has-sel .pk[aria-checked="false"] .pk-model .f.o{background:#8C8C8C}
+.picker.has-sel .pk[aria-checked="false"] .pk-model .f.o.front,.picker.has-sel .pk[aria-checked="false"] .pk-model .f.o.back{background:linear-gradient(180deg,#8C8C8C 0 78%,#FFFFFF 78% 88%,#8C8C8C 88%)}
+.picker.has-sel .pk[aria-checked="false"] .pk-model .f.i{background:#A6A6A6}
+.picker.has-sel .pk[aria-checked="false"] b,.picker.has-sel .pk[aria-checked="false"] small{color:var(--ink-70)}
+.pk-stage{position:relative;width:100%;height:104px;perspective:600px;display:grid;place-items:center;margin-top:6px}
+.pk-model{position:relative;width:0;height:0;transform-style:preserve-3d;transform:translateY(0) rotateX(-18deg) rotateY(-30deg) scale(var(--s));transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.pk[aria-checked="true"] .pk-model{transform:translateY(-12px) rotateX(-18deg) rotateY(-8deg) scale(calc(var(--s) * 1.1))}
+.pk-model .f{position:absolute;left:0;top:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.pk .pk-shadow{position:absolute;left:50%;bottom:6px;width:70%;height:14px;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(10,10,10,.28),transparent 68%);transition:.3s}
+.pk b{font:800 1.35rem/1 var(--f-head);text-transform:uppercase;margin-top:6px}
+.pk small{font-size:.92rem;font-weight:600;color:var(--ink-70)}
+.pk-check{position:absolute;top:8px;right:8px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);display:none;place-items:center;font:700 .9rem/1 var(--f-body)}
+.pk[aria-checked="true"] .pk-check{display:grid}
+.pk-zone{display:grid;gap:6px}
+.pk-zone label{font-weight:700}
+.pk-zone select{width:100%;min-height:52px;padding:10px 44px 10px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%230A0A0A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center;font:600 1.02rem/1.2 var(--f-body);color:var(--ink);appearance:none;-webkit-appearance:none}
+.pk-result{border:2px solid var(--ink);border-radius:16px;padding:18px;display:grid;gap:12px;background:var(--bg)}
+.pk-result p{margin:0}
+.pk-out{font:800 clamp(1.45rem,5.6vw,2rem)/1.1 var(--f-head);text-transform:uppercase;overflow-wrap:anywhere}
+.pk-note{font-size:.92rem;color:var(--ink-70)}
+.pk-result .btn{width:100%}
+.pk-result .btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
+@media(min-width:860px){
+  .pk{min-height:230px}
+  .pk[data-name="Chico"]{--s:.36 !important}
+  .pk[data-name="Mediano"]{--s:.46 !important}
+  .pk[data-name="Grande"]{--s:.56 !important}
+  .pk-stage{height:160px}
+  .picker{grid-template-columns:1.15fr .85fr;column-gap:28px;align-items:start}
+  .pk-row{grid-column:1;grid-row:1/span 3}
+  .pk-zone{grid-column:2}
+  .pk-result{grid-column:2}
+}
+@media(prefers-reduced-motion:reduce){.pk-model,.pk{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#servicios">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Contenedores El Pipi, inicio"><i></i>El Pipi</a>
+    <nav class="main" aria-label="Principal">
+      <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#elegir">Elegí tu contenedor</a><a href="#precios">Precios</a><a href="#galeria">Galería</a><a href="#contacto">Contacto y ubicación</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+  <div id="menu">
+    <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#elegir">Elegí tu contenedor</a><a href="#precios">Precios</a><a href="#galeria">Galería</a><a href="#contacto">Contacto y ubicación</a>
+  </div>
+</header>
+
+<main>
+<!-- INICIO -->
+<section id="inicio">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Santa Clara del Mar y alrededores</span>
+        <h1>Contenedores y volquetes <em>sin vueltas</em></h1>
+        <p class="lead" style="margin-top:18px">Servicio de volquetes, tierras y escombro. Nos respaldan las palabras cumplimiento, compromiso y responsabilidad.</p>
+        <div class="btns">
+          <a class="btn btn-acc" data-wa href="https://wa.me/5492235409831?text=%C2%A1Hola!%20Vi%20la%20web%20de%20El%20Pipi%20y%20quiero%20consultar%20por%20un%20contenedor.">Pedí por WhatsApp</a>
+          <a class="btn btn-line" href="#precios">Ver valores por zona</a>
+        </div>
+        <ul class="chips">
+          <li>Entregas de lunes a viernes, 8 a 13 hs</li>
+          <li>Minipala y venta de tierra</li>
+        </ul>
+      </div>
+      <div class="hero-3d" id="stage" role="img" aria-label="Modelo 3D de un volquete. Arrastrá para girarlo.">
+        <div class="shadow"></div>
+        <div id="skip3d"></div>
+        <div class="hint">Arrastrá para girar el volquete ↔</div>
+      </div>
+    </div>
+    <figure class="hero-photo rv" style="margin-bottom:0">
+      <img src="img/hero-camion.webp" alt="Camión de El Pipi con porta-volquete por un camino de tierra en Santa Clara del Mar" width="780" height="270" fetchpriority="high" data-par="0.03">
+      <figcaption class="tag">Foto real de El Pipi · original en alta: pendiente</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+<!-- SELECTOR DE CONTENEDORES -->
+<section id="elegir" style="padding-top:8px;overflow-x:clip">
+  <div class="wrap">
+    <span class="eyebrow">Elegí tu contenedor</span>
+    <h2 class="rv">¿Qué medida necesitás?</h2>
+    <p class="lead rv" style="margin-top:12px">Tocá un volquete y elegí tu zona. Las tres medidas cuestan lo mismo: el valor depende de la zona, por 4 días.</p>
+    <div class="picker rv" id="picker">
+      <div class="pk-row" role="radiogroup" aria-label="Medida del contenedor">
+        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Chico" data-m3="1 m³" style="--s:.105"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Chico</b><small>1 m³</small></button>
+        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Mediano" data-m3="3 m³" style="--s:.135"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Mediano</b><small>3 m³</small></button>
+        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Grande" data-m3="5 m³" style="--s:.15"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Grande</b><small>5 m³</small></button>
+      </div>
+      <div class="pk-zone">
+        <label for="zoneSel">Tu zona</label>
+        <select id="zoneSel">
+          <option value="">Elegí tu zona</option>
+          <optgroup label="$130.000 por 4 días">
+            <option data-p="130.000">Santa Clara del Mar</option><option data-p="130.000">Camet Norte</option><option data-p="130.000">Frente Mar</option><option data-p="130.000">Santa Elena</option><option data-p="130.000">Playa Dorada</option><option data-p="130.000">Tipantu</option><option data-p="130.000">Atlántida</option>
+          </optgroup>
+          <optgroup label="$150.000 por 4 días">
+            <option data-p="150.000">Mar de Cobo</option><option data-p="150.000">La Baliza</option><option data-p="150.000">La Caleta</option><option data-p="150.000">Parque Lago</option>
+          </optgroup>
+          <optgroup label="$160.000 por 4 días">
+            <option data-p="160.000">Mar Chiquita</option><option data-p="160.000">Costa del Sol</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="pk-result">
+        <p class="pk-out" id="pkOut" aria-live="polite">Elegí una medida y tu zona</p>
+        <p class="pk-note">Precio por 4 días, igual para las tres medidas.</p>
+        <a class="btn btn-acc" id="pkWa" aria-disabled="true" target="_blank" rel="noopener" href="https://wa.me/5492235409831">Pedir este por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="wrap">
+    <span class="eyebrow">Servicios</span>
+    <h2 class="rv">Lo que hacemos</h2>
+    <p class="lead rv" style="margin-top:12px">Pasá tu consulta por WhatsApp y te respondemos. Todo lo que no tiene precio publicado se consulta.</p>
+    <div class="cards">
+      <div class="tilt rv"><article class="card">
+        <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round"><path d="M2 8h20l-3 10H5z"/><path d="M6 8V5h12v3"/></svg></div>
+        <h3>Contenedores y volquetes</h3>
+        <p>Alquiler de contenedores en tres medidas, con entrega y retiro.</p>
+        <ul><li>Chico: 1 m³</li><li>Mediano: 3 m³</li><li>Grande: 5 m³</li></ul>
+        <p><a href="#precios"><b>Ver valores por zona →</b></a></p>
+      </article></div>
+      <div class="tilt rv"><article class="card">
+        <div class="thumb"><img src="img/stock-minipala.webp" alt="Minipala amarilla trabajando sobre tierra (foto ilustrativa de banco de imágenes)" loading="lazy" width="700" height="938"><span class="tag ill">Foto ilustrativa, no es de El Pipi</span></div>
+        <h3>Alquiler de minipala</h3>
+        <p>Consultá por servicio de minipala.</p>
+        <p>Valor: <span class="falta">[FALTA: precio de minipala]</span></p>
+      </article></div>
+      <div class="tilt rv"><article class="card">
+        <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round"><path d="M3 19h18"/><path d="M5 19l4-9 4 9"/><path d="M11 19l4-6 4 6"/></svg></div>
+        <h3>Venta de tierra y escombro</h3>
+        <p>Tierra negra, colorada, tosca y escombro.</p>
+        <p>Valor: <span class="falta">[FALTA: precio por viaje o m³]</span></p>
+      </article></div>
+      <div class="tilt rv"><article class="card">
+        <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg></div>
+        <h3>Excavaciones y nivelado</h3>
+        <ul><li>Excavaciones</li><li>Rellenamos y nivelamos terrenos</li><li>Sacamos raíces de plantas y árboles</li></ul>
+        <p>Valor: <span class="falta">[FALTA: precio de excavaciones]</span></p>
+      </article></div>
+      <div class="tilt rv"><article class="card">
+        <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Pozos ciegos y motopisón</h3>
+        <p>Pozos ciegos y motopisón de suelos (Honda).</p>
+        <p><span class="falta">[FALTA: confirmar que siguen vigentes; el dato viene de una historia de 2019]</span></p>
+        <p>Valor: <span class="falta">[FALTA: precio de pozos ciegos]</span></p>
+      </article></div>
+      <div class="tilt rv"><article class="card" style="background:var(--ink);color:var(--bg)">
+        <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5h16v11H8l-4 4z"/></svg></div>
+        <h3>¿Otro trabajo?</h3>
+        <p style="color:rgba(250,250,246,.86)">Consultá por sus precios y más trabajos. Contanos qué necesitás y te decimos si lo hacemos.</p>
+        <p><a class="btn btn-acc on-dark" style="box-shadow:none;min-height:48px" data-wa href="https://wa.me/5492235409831?text=%C2%A1Hola!%20Vi%20la%20web%20de%20El%20Pipi%20y%20quiero%20consultar%20por%20un%20trabajo.">Consultar por WhatsApp</a></p>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- BANDA PARALLAX (imagen ilustrativa) -->
+<section class="band" aria-label="Movimiento de suelos">
+  <div class="bg" data-par="0.18" style="background-image:url(img/stock-excavadora.webp)"></div>
+  <div class="wrap rv">
+    <h2>Tierra, escombro y movimiento de suelos</h2>
+    <p style="margin-top:14px">Rellenos, nivelados, raíces y excavaciones en Santa Clara del Mar y alrededores.</p>
+  </div>
+  <span class="tag ill">Imagen ilustrativa de banco de imágenes · no es un trabajo de El Pipi</span>
+</section>
+
+<!-- PRECIOS -->
+<section id="precios">
+  <div class="wrap">
+    <span class="eyebrow">Valores por zona</span>
+    <h2 class="rv">Contenedor por 4 días</h2>
+    <p class="lead rv" style="margin-top:12px">El valor es el mismo para todas las medidas (chico, mediano y grande). Tocá tu zona y te abre el WhatsApp con el pedido armado.</p>
+    <div class="sizes rv" aria-label="Medidas disponibles">
+      <div class="size"><svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M8 10h28l-4 16H12z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round"/></svg><div><b>Chico</b><span>1 m³</span></div></div>
+      <div class="size"><svg width="62" height="40" viewBox="0 0 62 40" aria-hidden="true"><path d="M6 10h50l-6 26H12z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round"/></svg><div><b>Mediano</b><span>3 m³</span></div></div>
+      <div class="size"><svg width="80" height="48" viewBox="0 0 80 48" aria-hidden="true"><path d="M4 10h72l-8 34H12z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round"/></svg><div><b>Grande</b><span>5 m³</span></div></div>
+    </div>
+    <div class="tiers">
+      <div class="tilt rv"><div class="tier t1 card">
+        <span class="eyebrow">Zona 1</span>
+        <span class="price">$130.000</span><small>por 4 días</small>
+        <ul class="zones" data-zones>
+          <li><a href="#" data-z="Santa Clara del Mar">Santa Clara del Mar</a></li><li><a href="#" data-z="Camet Norte">Camet Norte</a></li><li><a href="#" data-z="Frente Mar">Frente Mar</a></li><li><a href="#" data-z="Santa Elena">Santa Elena</a></li><li><a href="#" data-z="Playa Dorada">Playa Dorada</a></li><li><a href="#" data-z="Tipantu">Tipantu</a></li><li><a href="#" data-z="Atlántida">Atlántida</a></li>
+        </ul>
+      </div></div>
+      <div class="tilt rv"><div class="tier card">
+        <span class="eyebrow">Zona 2</span>
+        <span class="price">$150.000</span><small>por 4 días</small>
+        <ul class="zones" data-zones>
+          <li><a href="#" data-z="Mar de Cobo">Mar de Cobo</a></li><li><a href="#" data-z="La Baliza">La Baliza</a></li><li><a href="#" data-z="La Caleta">La Caleta</a></li><li><a href="#" data-z="Parque Lago">Parque Lago</a></li>
+        </ul>
+      </div></div>
+      <div class="tilt rv"><div class="tier card">
+        <span class="eyebrow">Zona 3</span>
+        <span class="price">$160.000</span><small>por 4 días</small>
+        <ul class="zones" data-zones>
+          <li><a href="#" data-z="Mar Chiquita">Mar Chiquita</a></li><li><a href="#" data-z="Costa del Sol">Costa del Sol</a></li>
+        </ul>
+      </div></div>
+    </div>
+    <p class="note">Valores informados por El Pipi. <span class="falta">[FALTA: fecha de vigencia de los precios]</span> · <span class="falta">[FALTA: confirmar duración del servicio: 4 días (mensaje del cliente) o 48 hs (flyer)]</span> · ¿Tu barrio no está? Consultá por WhatsApp.</p>
+  </div>
+</section>
+
+<!-- CÓMO PEDIR -->
+<section id="como" style="background:var(--ink-06)">
+  <div class="wrap how">
+    <div>
+      <span class="eyebrow">Cómo pedir</span>
+      <h2 class="rv">Para agendar tu contenedor</h2>
+      <p class="lead rv" style="margin-top:12px">Mandanos por WhatsApp estos datos:</p>
+      <ol class="steps rv">
+        <li><b>Tu apellido</b></li>
+        <li><b>Dirección escrita</b></li>
+        <li><b>Pin de ubicación</b> de WhatsApp</li>
+        <li><b>Foto del frente</b> desde la calle</li>
+        <li>Si es <b>barrio privado</b>: el número de lote</li>
+      </ol>
+      <p class="note" style="margin-top:18px"><b>Entrega:</b> de lunes a viernes de 8:00 a 13:00, con terreno seco y acceso despejado. Sujeto al clima. Nos comunicamos antes de retirar el contenedor.</p>
+      <div class="rules rv">
+        <h3>Normas de uso</h3>
+        <ul>
+          <li><b>La carga es al ras:</b> no sobrepasar los bordes.</li>
+          <li>Prohibido prender fuego.</li>
+          <li>Prohibido tirar residuos domiciliarios (bolsas de cocina o baño), patológicos e inflamables, como neumáticos y colchones.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tilt rv">
+      <div class="illus card" style="padding:0;height:auto" data-tilt-soft>
+        <img src="img/stock-camion-contenedor.webp" alt="Camión llevando un contenedor rojo por una ruta (foto ilustrativa de banco de imágenes)" loading="lazy" width="700" height="934">
+        <span class="tag ill">Foto ilustrativa, no es de El Pipi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+  <div class="wrap">
+    <span class="eyebrow">Galería</span>
+    <h2 class="rv">Trabajos y equipos de El Pipi</h2>
+    <p class="lead rv" style="margin-top:12px">Fotos reales del cliente, recortadas de capturas de pantalla. <span class="falta">[FALTA: fotos originales en alta calidad]</span> Tocá una foto para verla grande.</p>
+    <div class="gal">
+      <div class="tilt rv wide-wrap"><button data-lb="img/banner-el-pipi.webp" data-cap="Banner de El Pipi: contenedores, porta volquetes, Santa Clara del Mar"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/banner-el-pipi.webp" alt="Banner de Contenedores El Pipi, Santa Clara del Mar, porta volquetes" loading="lazy" width="642" height="355" style="object-fit:contain;background:#fff"><figcaption>Banner de El Pipi (captura)</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/minipala-contenedor.webp" data-cap="Minipala cargando un contenedor de El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/minipala-contenedor.webp" alt="Minipala blanca cargando tierra en un contenedor rojo de El Pipi" loading="lazy" width="356" height="473"><figcaption>Minipala cargando un contenedor</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/camion-con-contenedor.webp" data-cap="Camión de El Pipi con porta-volquete"><figure class="shot card" style="margin:0;padding:0"><img src="img/camion-con-contenedor.webp" alt="Camión con porta-volquete y contenedor sobre el pasto" loading="lazy" width="356" height="483"><figcaption>Camión con porta-volquete</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/camiones-taller.webp" data-cap="Los camiones de El Pipi en el taller, Santa Clara del Mar"><figure class="shot card" style="margin:0;padding:0"><img src="img/camiones-taller.webp" alt="Camiones de la flota en un galpón" loading="lazy" width="900" height="673"><figcaption>La flota en el taller</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/camion-porta-volquetes.webp" data-cap="Camión porta volquetes con contenedor rojo El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/camion-porta-volquetes.webp" alt="Camión con contenedor rojo El Pipi" loading="lazy" width="307" height="205"><figcaption>Camión con contenedor El Pipi</figcaption></figure></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO Y UBICACIÓN -->
+<section id="contacto" style="background:var(--ink-06)">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow">Contacto y ubicación</span>
+      <h2 class="rv">Hablemos</h2>
+      <p class="lead rv" style="margin-top:12px">La forma más rápida es WhatsApp. El perfil de WhatsApp Business figura como abierto las 24 horas; las entregas son de lunes a viernes de 8 a 13 hs.</p>
+      <div class="btns"><a class="btn btn-acc" data-wa href="https://wa.me/5492235409831?text=%C2%A1Hola!%20Vi%20la%20web%20de%20El%20Pipi%20y%20quiero%20consultar%20por%20un%20contenedor.">WhatsApp +54 9 223 540-9831</a></div>
+      <ul class="list rv">
+        <li><b>Teléfono / WhatsApp</b><a href="tel:+5492235409831">223 540-9831</a></li>
+        <li><b>Email</b><a href="mailto:sanmiguelguillermo@hotmail.com">sanmiguelguillermo@hotmail.com</a></li>
+        <li><b>Instagram</b><a href="https://www.instagram.com/elpipicontenedores/" target="_blank" rel="noopener">@elpipicontenedores</a></li>
+        <li><b>Facebook</b><span class="falta">[FALTA: link de Facebook verificado]</span></li>
+        <li><b>Zona de trabajo</b>Santa Clara del Mar y alrededores</li>
+        <li><b>Dirección</b><span class="falta">[FALTA: dirección exacta]</span></li>
+        <li><b>Horario de atención al público</b><span class="falta">[FALTA: horarios más allá de la entrega de lunes a viernes, 8 a 13 hs]</span></li>
+      </ul>
+    </div>
+    <div class="map rv">
+      <iframe title="Mapa de Santa Clara del Mar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Santa+Clara+del+Mar,+Buenos+Aires,+Argentina&z=13&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Contenedores El Pipi</b> · Santa Clara del Mar · WhatsApp +54 9 223 540-9831
+    <small>Fotos de camiones, minipala, banner y taller: material propio de El Pipi (capturas de sus perfiles). Imágenes ilustrativas, marcadas como tales en la página: Pexels, licencia gratuita de uso comercial; autores: Deyler Rivera Segura (excavadora), Alfin Auzikri (camión con contenedor rojo) y un autor sin nombre visible en la página (minipala amarilla).</small>
+    <small>Sitio diseñado por PixelNorte.</small>
+  </div>
+</footer>
+
+<a class="wa" data-wa id="wa" href="https://wa.me/5492235409831?text=%C2%A1Hola!%20Vi%20la%20web%20de%20El%20Pipi%20y%20quiero%20consultar%20por%20un%20contenedor." aria-label="Escribir por WhatsApp a El Pipi">
+  <svg viewBox="0 0 24 24" fill="#0A0A0A" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2zm5.8 14.1c-.25.7-1.45 1.35-2 1.4-.52.05-1 .24-3.4-.7-2.9-1.15-4.75-4.1-4.9-4.3-.14-.2-1.15-1.53-1.15-2.92s.72-2.07.98-2.35c.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.24.57.8 1.97.87 2.1.07.14.12.3.02.5-.1.2-.14.32-.28.5-.14.16-.3.36-.43.48-.14.14-.29.3-.12.58.16.28.72 1.18 1.55 1.9 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.2.7-.82.88-1.1.18-.28.37-.23.62-.14.26.1 1.64.77 1.92.92.28.14.46.2.53.32.07.12.07.7-.18 1.4z"/></svg>
+  <span>WhatsApp<small>Pedí tu contenedor</small></span>
+</a>
+
+<dialog id="lb"><button class="x" aria-label="Cerrar">✕</button><img alt=""><p></p></dialog>
+
+<script>
+(function(){
+  var WA="5492235409831", reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fine=window.matchMedia("(hover:hover) and (pointer:fine)").matches;
+
+  /* menú móvil */
+  var b=document.getElementById("burger"), m=document.getElementById("menu");
+  b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o);});
+  m.addEventListener("click",function(e){if(e.target.tagName==="A"){m.classList.remove("open");b.setAttribute("aria-expanded","false");}});
+
+  /* zonas -> WhatsApp con mensaje armado */
+  document.querySelectorAll("[data-z]").forEach(function(a){
+    var z=a.getAttribute("data-z");
+    a.href="https://wa.me/"+WA+"?text="+encodeURIComponent("¡Hola! Vi la web de El Pipi. Quiero alquilar un contenedor en "+z+". ¿Tienen disponibilidad?");
+    a.target="_blank"; a.rel="noopener";
+  });
+
+  /* reveal on scroll */
+  var rv=document.querySelectorAll(".rv");
+  if("IntersectionObserver" in window && !reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+    rv.forEach(function(el){io.observe(el);});
+  } else rv.forEach(function(el){el.classList.add("in");});
+
+  /* tilt 3D en tarjetas (puntero) */
+  document.querySelectorAll(".tilt").forEach(function(w){
+    var c=w.firstElementChild; if(!c) return;
+    if(!c.classList.contains("card")) c=w.querySelector(".card")||c;
+    var max=w.querySelector(".thumb")||c.classList.contains("tier")?7:9, raf=0;
+    function mv(e){
+      var r=w.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      cancelAnimationFrame(raf);
+      raf=requestAnimationFrame(function(){c.classList.add("on");c.style.transform="rotateX("+(-y*max).toFixed(2)+"deg) rotateY("+(x*max).toFixed(2)+"deg) translateZ(0)";});
+    }
+    function lv(){cancelAnimationFrame(raf);c.classList.remove("on");c.style.transform="";}
+    if(reduce) return;
+    w.addEventListener("pointermove",function(e){if(e.pointerType==="mouse"||e.pointerType==="pen"||e.buttons) mv(e); else mv(e);});
+    w.addEventListener("pointerleave",lv); w.addEventListener("pointerup",function(e){if(e.pointerType==="touch")setTimeout(lv,350);}); w.addEventListener("pointercancel",lv);
+  });
+
+  /* parallax suave */
+  var par=[].slice.call(document.querySelectorAll("[data-par]")), tick=false;
+  function doPar(){
+    var vh=window.innerHeight;
+    par.forEach(function(el){
+      var host=el.closest("section,figure")||el, r=host.getBoundingClientRect();
+      if(r.bottom<-100||r.top>vh+100) return;
+      var k=parseFloat(el.getAttribute("data-par")), off=((r.top+r.height/2)-vh/2)*k*-1;
+      el.style.transform=el.tagName==="IMG"?"translate3d(0,"+off.toFixed(1)+"px,0) scale(1.15)":"translate3d(0,"+off.toFixed(1)+"px,0)";
+    }); tick=false;
+  }
+  if(!reduce){window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(doPar);}},{passive:true});window.addEventListener("resize",doPar);doPar();}
+
+  /* galería: lightbox */
+  var lb=document.getElementById("lb"), li=lb.querySelector("img"), lp=lb.querySelector("p");
+  document.querySelectorAll("[data-lb]").forEach(function(bt){
+    bt.addEventListener("click",function(){li.src=bt.getAttribute("data-lb");li.alt=bt.getAttribute("data-cap");lp.textContent=bt.getAttribute("data-cap");
+      if(lb.showModal) lb.showModal(); else lb.setAttribute("open","");});
+  });
+  lb.addEventListener("click",function(e){if(e.target===lb||e.target.className==="x"){lb.close?lb.close():lb.removeAttribute("open");}});
+
+  /* volquete 3D en CSS (sin librerías) */
+  var W=260,D=170,w=160,d=100,H=90;
+  var L1=Math.sqrt(H*H+Math.pow((D-d)/2,2)), a=Math.atan((D-d)/2/H)*180/Math.PI;
+  var L2=Math.sqrt(H*H+Math.pow((W-w)/2,2)), bb=Math.atan((W-w)/2/H)*180/Math.PI;
+  var zc=(D+d)/4, xc=(W+w)/4;
+  var root=document.getElementById("skip3d");
+  function face(cls,wd,ht,tr,clip,txt){
+    [["o",""],["i","rotateY(180deg)"]].forEach(function(p){
+      var e=document.createElement("div"); e.className="f "+p[0]+" "+cls+(txt&&p[0]==="o"?" lbl":"");
+      e.style.width=wd+"px"; e.style.height=ht+"px"; e.style.marginLeft=(-wd/2)+"px"; e.style.marginTop=(-ht/2)+"px";
+      e.style.transform=tr+(p[1]?" "+p[1]:"");
+      if(clip) e.style.clipPath=clip; if(clip) e.style.webkitClipPath=clip;
+      if(txt&&p[0]==="o") e.textContent=txt;
+      root.appendChild(e);
+    });
+  }
+  function trap(top,bot){var i=((top-bot)/2/top*100).toFixed(2);return "polygon(0 0,100% 0,"+(100-i)+"% 100%,"+i+"% 100%)";}
+  face("front",W,L1,"translateZ("+zc+"px) rotateX("+(-a)+"deg)",trap(W,w),"EL PIPI");
+  face("back",W,L1,"rotateY(180deg) translateZ("+zc+"px) rotateX("+(-a)+"deg)",trap(W,w),"EL PIPI");
+  face("right",D,L2,"rotateY(90deg) translateZ("+xc+"px) rotateX("+(-bb)+"deg)",trap(D,d),"");
+  face("left",D,L2,"rotateY(-90deg) translateZ("+xc+"px) rotateX("+(-bb)+"deg)",trap(D,d),"");
+  face("floor",w,d,"translateY("+(H/2)+"px) rotateX(90deg)","","");
+  /* rotación: arrastre + giro lento automático (se pausa fuera de pantalla) */
+  var stage=document.getElementById("stage"), ry=-32, rx=-18, vel=reduce?0:.18, drag=false, lx=0, ly=0, vis=true, raf2=0;
+  var scl=function(){return window.innerWidth>=860?1.25:.82;};
+  function paint(){root.style.transform="rotateX("+rx+"deg) rotateY("+ry+"deg) scale("+scl()+")";}
+  function loop(){ if(!vis){raf2=0;return;} if(!drag) ry+=vel; paint(); raf2=requestAnimationFrame(loop);}
+  stage.addEventListener("pointerdown",function(e){drag=true;lx=e.clientX;ly=e.clientY;try{stage.setPointerCapture(e.pointerId);}catch(_){} if(vel===0&&!raf2)paint();});
+  stage.addEventListener("pointermove",function(e){if(!drag)return;ry+=(e.clientX-lx)*.6;rx=Math.max(-50,Math.min(5,rx-(e.clientY-ly)*.3));lx=e.clientX;ly=e.clientY;if(vel===0)paint();});
+  ["pointerup","pointercancel"].forEach(function(n){stage.addEventListener(n,function(){drag=false;});});
+  if("IntersectionObserver" in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis&&!raf2)raf2=requestAnimationFrame(loop);}).observe(stage);}
+  paint(); if(!reduce) raf2=requestAnimationFrame(loop);
+
+  /* selector de contenedores: tres volquetes 3D */
+  (function(){
+    var W=260,D=170,w=160,d=100,H=90;
+    var L1=Math.sqrt(H*H+Math.pow((D-d)/2,2)), a=Math.atan((D-d)/2/H)*180/Math.PI;
+    var L2=Math.sqrt(H*H+Math.pow((W-w)/2,2)), bb=Math.atan((W-w)/2/H)*180/Math.PI;
+    var zc=(D+d)/4, xc=(W+w)/4;
+    function trap(top,bot){var i=((top-bot)/2/top*100).toFixed(2);return "polygon(0 0,100% 0,"+(100-i)+"% 100%,"+i+"% 100%)";}
+    function face(root,cls,wd,ht,tr,clip,txt){
+      [["o",""],["i","rotateY(180deg)"]].forEach(function(p){
+        var e=document.createElement("div"); e.className="f "+p[0]+" "+cls+(txt&&p[0]==="o"?" lbl":"");
+        e.style.width=wd+"px"; e.style.height=ht+"px"; e.style.marginLeft=(-wd/2)+"px"; e.style.marginTop=(-ht/2)+"px";
+        e.style.transform=tr+(p[1]?" "+p[1]:"");
+        if(clip){e.style.clipPath=clip;e.style.webkitClipPath=clip;}
+        if(txt&&p[0]==="o") e.textContent=txt;
+        root.appendChild(e);
+      });
+    }
+    var pks=[].slice.call(document.querySelectorAll(".pk"));
+    pks.forEach(function(b){
+      var m=b.querySelector(".pk-model");
+      face(m,"front",W,L1,"translateZ("+zc+"px) rotateX("+(-a)+"deg)",trap(W,w),"EL PIPI");
+      face(m,"back",W,L1,"rotateY(180deg) translateZ("+zc+"px) rotateX("+(-a)+"deg)",trap(W,w),"EL PIPI");
+      face(m,"right",D,L2,"rotateY(90deg) translateZ("+xc+"px) rotateX("+(-bb)+"deg)",trap(D,d),"");
+      face(m,"left",D,L2,"rotateY(-90deg) translateZ("+xc+"px) rotateX("+(-bb)+"deg)",trap(D,d),"");
+      face(m,"floor",w,d,"translateY("+(H/2)+"px) rotateX(90deg)","","");
+    });
+    var picker=document.getElementById("picker"), sel=document.getElementById("zoneSel"), out=document.getElementById("pkOut"), wa=document.getElementById("pkWa");
+    var chosen=null;
+    function update(){
+      var opt=sel.options[sel.selectedIndex], zone=sel.value, price=opt?opt.getAttribute("data-p"):null;
+      pks.forEach(function(b){b.setAttribute("aria-checked", b===chosen?"true":"false");});
+      picker.classList.toggle("has-sel",!!chosen);
+      if(chosen&&zone){
+        var nm=chosen.getAttribute("data-name"), m3=chosen.getAttribute("data-m3");
+        out.textContent=nm+" · "+m3+" · "+zone+" · $"+price+" por 4 días";
+        wa.href="https://wa.me/5492235409831?text="+encodeURIComponent("¡Hola! Vi la web de El Pipi. Quiero pedir el contenedor "+nm+" ("+m3+") en "+zone+".");
+        wa.setAttribute("aria-disabled","false");
+      } else {
+        out.textContent=chosen?"Elegí tu zona para ver el precio":(zone?"Elegí una medida":"Elegí una medida y tu zona");
+        wa.setAttribute("aria-disabled","true");
+      }
+    }
+    pks.forEach(function(b){ b.addEventListener("click",function(){chosen=b;update();}); });
+    /* swipe horizontal sobre la fila: cambia de medida (eventos touch: el navegador cancela el pointer al hacer scroll) */
+    var row=document.querySelector(".pk-row"), sx=0, sy=0, lx=0, ly=0, swiped=false;
+    row.style.touchAction="pan-y";
+    row.addEventListener("touchstart",function(e){var t=e.touches[0];sx=lx=t.clientX;sy=ly=t.clientY;swiped=false;},{passive:true});
+    row.addEventListener("touchmove",function(e){var t=e.touches[0];lx=t.clientX;ly=t.clientY;},{passive:true});
+    row.addEventListener("touchend",function(e){
+      var dx=lx-sx, dy=ly-sy;
+      if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){
+        swiped=true;
+        var i=chosen?pks.indexOf(chosen):(dx<0?-1:pks.length);
+        i=Math.max(0,Math.min(pks.length-1,i+(dx<0?1:-1)));
+        chosen=pks[i]; update();
+        setTimeout(function(){swiped=false;},400);
+      }
+    },{passive:true});
+    row.addEventListener("click",function(e){ if(swiped){e.stopPropagation();e.preventDefault();swiped=false;} },true);
+    sel.addEventListener("change",update);
+    update();
+  })();
+  (function(){
+    var fw=document.getElementById("wa"), pk=document.getElementById("pkWa");
+    if(!fw||!pk||!("IntersectionObserver" in window)) return;
+    fw.style.transition="opacity .25s,transform .25s";
+    new IntersectionObserver(function(es){var on=es[0].isIntersecting;fw.style.opacity=on?"0":"1";fw.style.transform=on?"translateY(20px)":"";fw.style.pointerEvents=on?"none":"";fw.setAttribute("aria-hidden",on?"true":"false");},{threshold:.2}).observe(pk);
+  })();
+})();
+</script>
+</body>
+</html>
