@@ -506,6 +506,12 @@ section{padding:88px 0}
 
 @media(min-width:761px){.slide-nav{margin-right:250px}}
 
+
+@media(max-width:760px){.wa{padding:6px;gap:0;right:12px;bottom:12px;min-height:0}.wa>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.wa svg{width:46px;height:46px}}
+
+@media(max-width:420px){.slide-dots button{width:13px}.slide-nav{gap:2px}.slide-arrow{width:34px;height:34px}.slide-ui-in{gap:8px}}
+
+.slide.real img{filter:brightness(1.5) contrast(1.06)}
 </style>
 </head>
 <body>
@@ -532,6 +538,11 @@ section{padding:88px 0}
       <picture>
         <source media="(max-width:760px)" srcset="img/slide-retroexcavadora-800.webp" width="800" height="533">
         <img src="img/slide-retroexcavadora-1600.webp" alt="Retroexcavadora amarilla cargando tierra en una obra (imagen ilustrativa)" width="1600" height="1066" fetchpriority="high" decoding="async" style="object-position:62% 55%">
+      </picture>
+    </div>
+    <div class="slide real" data-real="1">
+      <picture>
+        <img data-src="img/cliente-camion-verde.webp" data-src-m="img/cliente-camion-verde.webp" alt="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle" width="459" height="547" decoding="async" style="object-position:50% 45%">
       </picture>
     </div>
     <div class="slide">
@@ -780,9 +791,12 @@ section{padding:88px 0}
   <div class="wrap">
     <span class="eyebrow">Galería</span>
     <h2 class="rv">Trabajos y equipos de El Pipi</h2>
-    <p class="lead rv" style="margin-top:12px">Fotos reales del cliente, recortadas de capturas de pantalla. <span class="falta">[FALTA: fotos originales en alta calidad]</span> Tocá una foto para verla grande.</p>
+    <p class="lead rv" style="margin-top:12px">Fotos reales de El Pipi, tomadas de sus flyers y de capturas de sus perfiles. <span class="falta">[FALTA: fotos originales en alta calidad]</span> Tocá una foto para verla grande.</p>
     <div class="gal">
       <div class="tilt rv wide-wrap"><button data-lb="img/banner-el-pipi.webp" data-cap="Banner de El Pipi: contenedores, porta volquetes, Santa Clara del Mar"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/banner-el-pipi.webp" alt="Banner de Contenedores El Pipi, Santa Clara del Mar, porta volquetes" loading="lazy" width="642" height="355" style="object-fit:contain;background:#fff"><figcaption>Banner de El Pipi (captura)</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/cliente-camion-verde.webp" data-cap="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-camion-verde.webp" alt="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle" loading="lazy" width="459" height="547"><figcaption>Camión verde porta-volquetes</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/cliente-tierra-excavadora.webp" data-cap="Contenedor rojo de El Pipi cargado con tierra, con una excavadora y un operario detrás"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-tierra-excavadora.webp" alt="Contenedor rojo de El Pipi cargado con tierra, con una excavadora y un operario detrás" loading="lazy" width="242" height="242"><figcaption>Contenedor cargado con tierra</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/cliente-contenedor-azul.webp" data-cap="Contenedor azul de El Pipi, número 1"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-contenedor-azul.webp" alt="Contenedor azul de El Pipi, número 1, con el teléfono 155 409831 Santa Clara del Mar" loading="lazy" width="237" height="237"><figcaption>Contenedor azul El Pipi</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/minipala-contenedor.webp" data-cap="Minipala cargando un contenedor de El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/minipala-contenedor.webp" alt="Minipala blanca cargando tierra en un contenedor rojo de El Pipi" loading="lazy" width="356" height="473"><figcaption>Minipala cargando un contenedor</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/camion-con-contenedor.webp" data-cap="Camión de El Pipi con porta-volquete"><figure class="shot card" style="margin:0;padding:0"><img src="img/camion-con-contenedor.webp" alt="Camión con porta-volquete y contenedor sobre el pasto" loading="lazy" width="356" height="483"><figcaption>Camión con porta-volquete</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/camiones-taller.webp" data-cap="Los camiones de El Pipi en el taller, Santa Clara del Mar"><figure class="shot card" style="margin:0;padding:0"><img src="img/camiones-taller.webp" alt="Camiones de la flota en un galpón" loading="lazy" width="900" height="673"><figcaption>La flota en el taller</figcaption></figure></button></div>
@@ -823,7 +837,7 @@ section{padding:88px 0}
 <footer>
   <div class="wrap">
     <b>Contenedores El Pipi</b> · Santa Clara del Mar · WhatsApp +54 9 223 540-9831
-    <small>Fotos de camiones, minipala, banner y taller: material propio de El Pipi (capturas de sus perfiles). Imágenes ilustrativas, marcadas como tales en la página: Pexels, licencia gratuita de uso comercial; autores: Deyler Rivera Segura (excavadora), Alfin Auzikri (camión con contenedor rojo), Roger Brown (retroexcavadora, portada) y autores sin nombre visible en la página (cargadora frontal y minipala amarilla). Camión porta-volquetes roll-off: Boomer77, vía <a href="https://commons.wikimedia.org/wiki/File:Roll-Off.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, licencia <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</small>
+    <small>Fotos de camiones, minipala, banner y taller: material propio de El Pipi (sus flyers y capturas de sus perfiles). Imágenes ilustrativas, marcadas como tales en la página: Pexels, licencia gratuita de uso comercial; autores: Deyler Rivera Segura (excavadora), Alfin Auzikri (camión con contenedor rojo), Roger Brown (retroexcavadora, portada) y autores sin nombre visible en la página (cargadora frontal y minipala amarilla). Camión porta-volquetes roll-off: Boomer77, vía <a href="https://commons.wikimedia.org/wiki/File:Roll-Off.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, licencia <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</small>
     <small>Sitio diseñado por PixelNorte.</small>
   </div>
 </footer>
@@ -1039,6 +1053,7 @@ section{padding:88px 0}
         i=n;
       }
       dots.forEach(function(d,k){d.setAttribute("aria-selected",k===i?"true":"false");});
+      if(cap){ cap.style.visibility = slides[i].getAttribute("data-real")==="1" ? "hidden" : ""; }
       if(user) restart();
     }
     function next(){go(i+1);}
