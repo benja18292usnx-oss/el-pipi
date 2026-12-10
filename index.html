@@ -168,6 +168,9 @@ nav.main a:hover{border-bottom-color:var(--ink)}
 .gal .tilt{height:100%}
 .gal .wide-wrap{grid-column:span 2}
 .gal .wide-wrap>button,.gal .wide-wrap .shot{width:100%}
+/* fotos subidas sin medidas: se recortan para no romper el diseño */
+.shot.nodim img{width:100%;height:100%;object-fit:cover}
+@media(max-width:859px){.shot.wide.nodim{aspect-ratio:16/9}}
 dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:92vh;overflow:visible}
 dialog::backdrop{background:rgba(10,10,10,.86)}
 dialog img{max-width:94vw;max-height:80vh;border:3px solid var(--bg);border-radius:10px;background:var(--ink);margin:0 auto}
@@ -540,41 +543,41 @@ section{padding:88px 0}
   <div class="slides" id="slides">
     <div class="slide real is-active slide-dos" data-real="1">
       <picture>
-        <source media="(max-width:760px)" srcset="img/cliente-dos-contenedores-camion-720.webp" width="720" height="957">
-        <img src="img/cliente-dos-contenedores-camion.webp" alt="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes, bajo un cielo azul" width="963" height="1280" fetchpriority="high" decoding="async">
+        <source media="(max-width:760px)" srcset="img/subidas/cliente-dos-contenedores-camion-720.webp" width="720" height="957">
+        <img src="img/subidas/cliente-dos-contenedores-camion.webp" alt="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes, bajo un cielo azul" width="963" height="1280" fetchpriority="high" decoding="async">
       </picture>
     </div>
     <div class="slide real" data-real="1">
       <picture>
-        <source media="(max-width:760px)" srcset="img/cliente-camion-levantando-800.webp" width="800" height="600">
-        <img data-src="img/cliente-camion-levantando.webp" data-src-m="img/cliente-camion-levantando-800.webp" alt="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi sobre el pasto" width="1280" height="960" decoding="async" style="object-position:58% 42%">
+        <source media="(max-width:760px)" srcset="img/subidas/cliente-camion-levantando-800.webp" width="800" height="600">
+        <img data-src="img/subidas/cliente-camion-levantando.webp" data-src-m="img/subidas/cliente-camion-levantando-800.webp" alt="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi sobre el pasto" width="1280" height="960" decoding="async" style="object-position:58% 42%">
       </picture>
     </div>
     <div class="slide real" data-real="1">
       <picture>
-        <img data-src="img/cliente-contenedor-rojo-arboles.webp" data-src-m="img/cliente-contenedor-rojo-arboles.webp" alt="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla" width="960" height="347" decoding="async" style="object-position:42% 60%">
+        <img data-src="img/subidas/cliente-contenedor-rojo-arboles.webp" data-src-m="img/subidas/cliente-contenedor-rojo-arboles.webp" alt="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla" width="960" height="347" decoding="async" style="object-position:42% 60%">
       </picture>
     </div>
     <div class="slide real flyer" data-real="1">
       <picture>
-        <img data-src="img/cliente-camion-verde.webp" data-src-m="img/cliente-camion-verde.webp" alt="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle" width="459" height="547" decoding="async" style="object-position:50% 45%">
+        <img data-src="img/subidas/cliente-camion-verde.webp" data-src-m="img/subidas/cliente-camion-verde.webp" alt="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle" width="459" height="547" decoding="async" style="object-position:50% 45%">
       </picture>
     </div>
     <div class="slide">
       <picture>
-        <source media="(max-width:760px)" srcset="img/slide-cargadora-800.webp" width="800" height="450">
-        <img data-src="img/slide-cargadora-1600.webp" data-src-m="img/slide-cargadora-800.webp" alt="Cargadora frontal amarilla en una obra (imagen ilustrativa)" width="1600" height="900" decoding="async" style="object-position:50% 55%">
+        <source media="(max-width:760px)" srcset="img/subidas/slide-cargadora-800.webp" width="800" height="450">
+        <img data-src="img/subidas/slide-cargadora-1600.webp" data-src-m="img/subidas/slide-cargadora-800.webp" alt="Cargadora frontal amarilla en una obra (imagen ilustrativa)" width="1600" height="900" decoding="async" style="object-position:50% 55%">
       </picture>
     </div>
     <div class="slide">
       <picture>
-        <source media="(max-width:760px)" srcset="img/slide-camion-roll-off-800.webp" width="800" height="414">
-        <img data-src="img/slide-camion-roll-off-1600.webp" data-src-m="img/slide-camion-roll-off-800.webp" alt="Camión porta-volquetes levantando un contenedor roll-off (imagen ilustrativa)" width="1600" height="828" decoding="async" style="object-position:50% 50%">
+        <source media="(max-width:760px)" srcset="img/subidas/slide-camion-roll-off-800.webp" width="800" height="414">
+        <img data-src="img/subidas/slide-camion-roll-off-1600.webp" data-src-m="img/subidas/slide-camion-roll-off-800.webp" alt="Camión porta-volquetes levantando un contenedor roll-off (imagen ilustrativa)" width="1600" height="828" decoding="async" style="object-position:50% 50%">
       </picture>
     </div>
     <div class="slide">
       <picture>
-        <img data-src="img/stock-camion-contenedor.webp" data-src-m="img/stock-camion-contenedor.webp" alt="Camión con contenedor rojo en una ruta (imagen ilustrativa)" width="700" height="934" decoding="async" style="object-position:50% 46%">
+        <img data-src="img/subidas/stock-camion-contenedor.webp" data-src-m="img/subidas/stock-camion-contenedor.webp" alt="Camión con contenedor rojo en una ruta (imagen ilustrativa)" width="700" height="934" decoding="async" style="object-position:50% 46%">
       </picture>
     </div>
   </div>
@@ -770,18 +773,18 @@ section{padding:88px 0}
     <h2 class="rv">Trabajos y equipos de El Pipi</h2>
     <p class="lead rv" style="margin-top:12px">Fotos reales de El Pipi. Tocá una foto para verla grande.</p>
     <div class="gal">
-      <div class="tilt rv"><button data-lb="img/cliente-dos-contenedores-camion.webp" data-cap="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-dos-contenedores-camion-720.webp" alt="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes, bajo un cielo azul" loading="lazy" width="720" height="957" style="object-position:50% 55%"><figcaption>Dos contenedores y el camión porta-volquetes</figcaption></figure></button></div>
-      <div class="tilt rv"><button data-lb="img/cliente-camion-levantando.webp" data-cap="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-camion-levantando-800.webp" alt="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi sobre el pasto" loading="lazy" width="800" height="600" style="object-position:58% 40%"><figcaption>Camión levantando un contenedor</figcaption></figure></button></div>
-      <div class="tilt rv wide-wrap"><button data-lb="img/cliente-contenedor-rojo-arboles.webp" data-cap="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/cliente-contenedor-rojo-arboles.webp" alt="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla" loading="lazy" width="960" height="347"><figcaption>Contenedor rojo El Pipi en un terreno arbolado</figcaption></figure></button></div>
-      <div class="tilt rv"><button data-lb="img/cliente-contenedor-frente-casa.webp" data-cap="Contenedor rojo de El Pipi frente a una casa, durante un trabajo"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-contenedor-frente-casa-800.webp" alt="Contenedor rojo de El Pipi frente a una casa gris, durante un trabajo" loading="lazy" width="800" height="602" style="object-position:62% 55%"><figcaption>Contenedor frente a una casa</figcaption></figure></button></div>
-      <div class="tilt rv"><button data-lb="img/cliente-camion-verde.webp" data-cap="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-camion-verde.webp" alt="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle" loading="lazy" width="459" height="547"><figcaption>Camión verde porta-volquetes</figcaption></figure></button></div>
-            <div class="tilt rv"><button data-lb="img/cliente-contenedor-azul.webp" data-cap="Contenedor azul de El Pipi, número 1"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-contenedor-azul.webp" alt="Contenedor azul de El Pipi, número 1, con el teléfono 155 409831 Santa Clara del Mar" loading="lazy" width="237" height="237"><figcaption>Contenedor azul El Pipi</figcaption></figure></button></div>
-      <div class="tilt rv wide-wrap"><button data-lb="img/banner-el-pipi.webp" data-cap="Banner de El Pipi: contenedores, porta volquetes, Santa Clara del Mar"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/banner-el-pipi.webp" alt="Banner de Contenedores El Pipi, Santa Clara del Mar, porta volquetes" loading="lazy" width="642" height="355" style="object-fit:contain;background:#fff"><figcaption>Banner de El Pipi (captura)</figcaption></figure></button></div>
-            <div class="tilt rv"><button data-lb="img/camion-con-contenedor.webp" data-cap="Camión de El Pipi con porta-volquete"><figure class="shot card" style="margin:0;padding:0"><img src="img/camion-con-contenedor.webp" alt="Camión con porta-volquete y contenedor sobre el pasto" loading="lazy" width="356" height="483"><figcaption>Camión con porta-volquete</figcaption></figure></button></div>
-      <div class="tilt rv"><button data-lb="img/camiones-taller.webp" data-cap="Los camiones de El Pipi en el taller, Santa Clara del Mar"><figure class="shot card" style="margin:0;padding:0"><img src="img/camiones-taller.webp" alt="Camiones de la flota en un galpón" loading="lazy" width="900" height="673"><figcaption>La flota en el taller</figcaption></figure></button></div>
-      <div class="tilt rv"><button data-lb="img/camion-porta-volquetes.webp" data-cap="Camión porta volquetes con contenedor rojo El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/camion-porta-volquetes.webp" alt="Camión con contenedor rojo El Pipi" loading="lazy" width="307" height="205"><figcaption>Camión con contenedor El Pipi</figcaption></figure></button></div>
-      <div class="tilt rv wide-wrap"><button data-lb="img/stock-scania-abroll-1280.webp" data-cap="Camión levantando un contenedor roll-off rojo (imagen ilustrativa)"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/stock-scania-abroll-800.webp" srcset="img/stock-scania-abroll-800.webp 800w, img/stock-scania-abroll-1280.webp 1280w" sizes="(max-width:859px) 100vw, 66vw" alt="Camión Scania levantando un contenedor roll-off rojo (imagen ilustrativa)" loading="lazy" width="800" height="600"><figcaption>Camión con contenedor roll-off · Imagen ilustrativa</figcaption></figure></button></div>
-      <div class="tilt rv"><button data-lb="img/stock-atego-contenedor-1280.webp" data-cap="Camión porta-contenedores con contenedor verde (imagen ilustrativa)"><figure class="shot card" style="margin:0;padding:0"><img src="img/stock-atego-contenedor-800.webp" srcset="img/stock-atego-contenedor-800.webp 800w, img/stock-atego-contenedor-1280.webp 1280w" sizes="(max-width:859px) 50vw, 33vw" alt="Camión Mercedes-Benz Atego con contenedor verde (imagen ilustrativa)" loading="lazy" width="800" height="510"><figcaption>Camión porta-contenedores · Imagen ilustrativa</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/subidas/cliente-dos-contenedores-camion.webp" data-cap="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/cliente-dos-contenedores-camion-720.webp" alt="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes, bajo un cielo azul" loading="lazy" width="720" height="957" style="object-position:50% 55%"><figcaption>Dos contenedores y el camión porta-volquetes</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/subidas/cliente-camion-levantando.webp" data-cap="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/cliente-camion-levantando-800.webp" alt="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi sobre el pasto" loading="lazy" width="800" height="600" style="object-position:58% 40%"><figcaption>Camión levantando un contenedor</figcaption></figure></button></div>
+      <div class="tilt rv wide-wrap"><button data-lb="img/subidas/cliente-contenedor-rojo-arboles.webp" data-cap="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/subidas/cliente-contenedor-rojo-arboles.webp" alt="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla" loading="lazy" width="960" height="347"><figcaption>Contenedor rojo El Pipi en un terreno arbolado</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/subidas/cliente-contenedor-frente-casa.webp" data-cap="Contenedor rojo de El Pipi frente a una casa, durante un trabajo"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/cliente-contenedor-frente-casa-800.webp" alt="Contenedor rojo de El Pipi frente a una casa gris, durante un trabajo" loading="lazy" width="800" height="602" style="object-position:62% 55%"><figcaption>Contenedor frente a una casa</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/subidas/cliente-camion-verde.webp" data-cap="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/cliente-camion-verde.webp" alt="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle" loading="lazy" width="459" height="547"><figcaption>Camión verde porta-volquetes</figcaption></figure></button></div>
+            <div class="tilt rv"><button data-lb="img/subidas/cliente-contenedor-azul.webp" data-cap="Contenedor azul de El Pipi, número 1"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/cliente-contenedor-azul.webp" alt="Contenedor azul de El Pipi, número 1, con el teléfono 155 409831 Santa Clara del Mar" loading="lazy" width="237" height="237"><figcaption>Contenedor azul El Pipi</figcaption></figure></button></div>
+      <div class="tilt rv wide-wrap"><button data-lb="img/subidas/banner-el-pipi.webp" data-cap="Banner de El Pipi: contenedores, porta volquetes, Santa Clara del Mar"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/subidas/banner-el-pipi.webp" alt="Banner de Contenedores El Pipi, Santa Clara del Mar, porta volquetes" loading="lazy" width="642" height="355" style="object-fit:contain;background:#fff"><figcaption>Banner de El Pipi (captura)</figcaption></figure></button></div>
+            <div class="tilt rv"><button data-lb="img/subidas/camion-con-contenedor.webp" data-cap="Camión de El Pipi con porta-volquete"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/camion-con-contenedor.webp" alt="Camión con porta-volquete y contenedor sobre el pasto" loading="lazy" width="356" height="483"><figcaption>Camión con porta-volquete</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/subidas/camiones-taller.webp" data-cap="Los camiones de El Pipi en el taller, Santa Clara del Mar"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/camiones-taller.webp" alt="Camiones de la flota en un galpón" loading="lazy" width="900" height="673"><figcaption>La flota en el taller</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/subidas/camion-porta-volquetes.webp" data-cap="Camión porta volquetes con contenedor rojo El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/camion-porta-volquetes.webp" alt="Camión con contenedor rojo El Pipi" loading="lazy" width="307" height="205"><figcaption>Camión con contenedor El Pipi</figcaption></figure></button></div>
+      <div class="tilt rv wide-wrap"><button data-lb="img/subidas/stock-scania-abroll-1280.webp" data-cap="Camión levantando un contenedor roll-off rojo (imagen ilustrativa)"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/subidas/stock-scania-abroll-800.webp" srcset="img/subidas/stock-scania-abroll-800.webp 800w, img/subidas/stock-scania-abroll-1280.webp 1280w" sizes="(max-width:859px) 100vw, 66vw" alt="Camión Scania levantando un contenedor roll-off rojo (imagen ilustrativa)" loading="lazy" width="800" height="600"><figcaption>Camión con contenedor roll-off · Imagen ilustrativa</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/subidas/stock-atego-contenedor-1280.webp" data-cap="Camión porta-contenedores con contenedor verde (imagen ilustrativa)"><figure class="shot card" style="margin:0;padding:0"><img src="img/subidas/stock-atego-contenedor-800.webp" srcset="img/subidas/stock-atego-contenedor-800.webp 800w, img/subidas/stock-atego-contenedor-1280.webp 1280w" sizes="(max-width:859px) 50vw, 33vw" alt="Camión Mercedes-Benz Atego con contenedor verde (imagen ilustrativa)" loading="lazy" width="800" height="510"><figcaption>Camión porta-contenedores · Imagen ilustrativa</figcaption></figure></button></div>
     </div>
   </div>
 </section>
@@ -828,7 +831,104 @@ section{padding:88px 0}
 <dialog id="lb"><button class="x" aria-label="Cerrar">✕</button><img alt=""><p></p></dialog>
 
 <script>
+/* Fotos editables: data/fotos.json (lo edita el dueño con Pages CMS, ver .pages.yml).
+   Si el archivo no carga, queda el contenido que ya está escrito en este HTML. */
 (function(){
+  var DATOS="data/fotos.json", P="img/subidas/";
+  /* Versiones y medidas de las fotos que ya tiene el sitio, por ruta.
+     Una foto nueva (jpg/png sin versiones) no necesita nada acá: se muestra tal cual y se recorta con object-fit. */
+  var PORTADA={};
+  PORTADA[P+"cliente-dos-contenedores-camion.webp"]={m:P+"cliente-dos-contenedores-camion-720.webp",mw:720,mh:957,w:963,h:1280,cls:"slide-dos"};
+  PORTADA[P+"cliente-camion-levantando.webp"]={m:P+"cliente-camion-levantando-800.webp",mw:800,mh:600,w:1280,h:960,pos:"58% 42%"};
+  PORTADA[P+"cliente-contenedor-rojo-arboles.webp"]={w:960,h:347,pos:"42% 60%"};
+  PORTADA[P+"cliente-camion-verde.webp"]={w:459,h:547,pos:"50% 45%",cls:"flyer"};
+  PORTADA[P+"slide-cargadora-1600.webp"]={m:P+"slide-cargadora-800.webp",mw:800,mh:450,w:1600,h:900,pos:"50% 55%"};
+  PORTADA[P+"slide-camion-roll-off-1600.webp"]={m:P+"slide-camion-roll-off-800.webp",mw:800,mh:414,w:1600,h:828,pos:"50% 50%"};
+  PORTADA[P+"stock-camion-contenedor.webp"]={w:700,h:934,pos:"50% 46%"};
+  var GALERIA={};
+  GALERIA[P+"cliente-dos-contenedores-camion-720.webp"]={g:P+"cliente-dos-contenedores-camion.webp",w:720,h:957,pos:"50% 55%"};
+  GALERIA[P+"cliente-camion-levantando-800.webp"]={g:P+"cliente-camion-levantando.webp",w:800,h:600,pos:"58% 40%"};
+  GALERIA[P+"cliente-contenedor-rojo-arboles.webp"]={w:960,h:347};
+  GALERIA[P+"cliente-contenedor-frente-casa-800.webp"]={g:P+"cliente-contenedor-frente-casa.webp",w:800,h:602,pos:"62% 55%"};
+  GALERIA[P+"cliente-camion-verde.webp"]={w:459,h:547};
+  GALERIA[P+"cliente-contenedor-azul.webp"]={w:237,h:237};
+  GALERIA[P+"banner-el-pipi.webp"]={w:642,h:355,fit:"contain"};
+  GALERIA[P+"camion-con-contenedor.webp"]={w:356,h:483};
+  GALERIA[P+"camiones-taller.webp"]={w:900,h:673};
+  GALERIA[P+"camion-porta-volquetes.webp"]={w:307,h:205};
+  GALERIA[P+"stock-scania-abroll-800.webp"]={g:P+"stock-scania-abroll-1280.webp",w:800,h:600,set:P+"stock-scania-abroll-800.webp 800w, "+P+"stock-scania-abroll-1280.webp 1280w"};
+  GALERIA[P+"stock-atego-contenedor-800.webp"]={g:P+"stock-atego-contenedor-1280.webp",w:800,h:510,set:P+"stock-atego-contenedor-800.webp 800w, "+P+"stock-atego-contenedor-1280.webp 1280w"};
+
+  function limpio(v){return typeof v==="string"?v.replace(/^\s+|\s+$/g,""):"";}
+  function ruta(p){return limpio(p).replace(/^\/+/,"");}
+  function el(tag,attrs){var e=document.createElement(tag);for(var k in attrs){if(attrs[k]!==undefined&&attrs[k]!==null&&attrs[k]!==false&&attrs[k]!=="")e.setAttribute(k,attrs[k]);}return e;}
+  function validos(lista,max){return lista.filter(function(x){return x&&ruta(x.foto);}).slice(0,max);}
+
+  function portada(lista){
+    var root=document.getElementById("slides"), items=validos(lista,8);
+    if(!root||!items.length) return;
+    var primero=root.querySelector(".slide"), nodos=[];
+    items.forEach(function(it,n){
+      var foto=ruta(it.foto), v=PORTADA[foto]||{}, texto=limpio(it.texto), alt=limpio(it.descripcion), s;
+      var im0=primero&&n===0?primero.querySelector("img"):null;
+      if(im0&&im0.getAttribute("src")===foto&&im0.getAttribute("alt")===alt){ s=primero; }
+      else{
+        s=el("div",{"class":"slide"+(n===0?" is-active":"")+(v.cls?" "+v.cls:"")});
+        var pic=document.createElement("picture");
+        if(v.m) pic.appendChild(el("source",{media:"(max-width:760px)",srcset:v.m,width:v.mw,height:v.mh}));
+        var im=el("img",{alt:alt,width:v.w,height:v.h,decoding:"async",style:v.pos?"object-position:"+v.pos:""});
+        if(n===0){ im.setAttribute("src",foto); im.setAttribute("fetchpriority","high"); }
+        else{ im.setAttribute("data-src",foto); im.setAttribute("data-src-m",v.m||foto); }
+        pic.appendChild(im); s.appendChild(pic);
+      }
+      s.setAttribute("data-cap",texto);
+      if(texto) s.removeAttribute("data-real"); else s.setAttribute("data-real","1");
+      s.classList.toggle("real",!texto);
+      nodos.push(s);
+    });
+    while(root.firstChild) root.removeChild(root.firstChild);
+    nodos.forEach(function(s){root.appendChild(s);});
+  }
+
+  function galeria(lista){
+    var gal=document.querySelector("#galeria .gal"), items=validos(lista,40);
+    if(!gal||!items.length) return;
+    var nodos=items.map(function(it){
+      var foto=ruta(it.foto), v=GALERIA[foto]||{}, pie=limpio(it.texto), desc=limpio(it.descripcion)||pie;
+      var ancha=it.ancha===true||it.ancha==="true";
+      var cont=el("div",{"class":"tilt rv"+(ancha?" wide-wrap":"")});
+      var bt=el("button",{"data-lb":v.g||foto,"data-cap":desc});
+      var fig=el("figure",{"class":"shot"+(ancha?" wide":"")+" card"+(v.w?"":" nodim"),style:"margin:0;padding:0"});
+      var estilo=(v.pos?"object-position:"+v.pos+";":"")+(v.fit?"object-fit:"+v.fit+";background:#fff;":"");
+      var im=el("img",{src:foto,srcset:v.set,sizes:v.set?(ancha?"(max-width:859px) 100vw, 66vw":"(max-width:859px) 50vw, 33vw"):"",alt:desc,loading:"lazy",width:v.w,height:v.h,style:estilo.replace(/;$/,"")});
+      fig.appendChild(im);
+      if(pie){ var fc=document.createElement("figcaption"); fc.textContent=pie; fig.appendChild(fc); }
+      bt.appendChild(fig); cont.appendChild(bt); return cont;
+    });
+    while(gal.firstChild) gal.removeChild(gal.firstChild);
+    nodos.forEach(function(n){gal.appendChild(n);});
+  }
+
+  window.cargarFotos=function(listo){
+    var hecho=false, ctl=window.AbortController?new AbortController():null, t=0;
+    function fin(){ if(hecho) return; hecho=true; clearTimeout(t); listo(); }
+    if(!window.fetch||!window.Promise){ fin(); return; }
+    t=setTimeout(function(){ if(ctl) ctl.abort(); fin(); },4000);
+    fetch(DATOS,{cache:"no-cache",signal:ctl?ctl.signal:undefined})
+      .then(function(r){ if(!r.ok) throw new Error("datos"); return r.json(); })
+      .then(function(d){
+        if(hecho||!d) return;
+        try{ if(Array.isArray(d.portada)) portada(d.portada); }catch(e){}
+        try{ if(Array.isArray(d.galeria)) galeria(d.galeria); }catch(e){}
+      })
+      .catch(function(){})
+      .then(fin);
+  };
+})();
+</script>
+<script>
+(function(){
+  function iniciarSitio(){
   var WA="5492235409831", reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var fine=window.matchMedia("(hover:hover) and (pointer:fine)").matches;
 
@@ -1031,7 +1131,7 @@ section{padding:88px 0}
         i=n;
       }
       dots.forEach(function(d,k){d.setAttribute("aria-selected",k===i?"true":"false");});
-      if(cap){ cap.style.visibility = slides[i].getAttribute("data-real")==="1" ? "hidden" : ""; }
+      if(cap){ if(slides[i].hasAttribute("data-cap")) cap.textContent=slides[i].getAttribute("data-cap"); cap.style.visibility = slides[i].getAttribute("data-real")==="1" ? "hidden" : ""; }
       if(user) restart();
     }
     function next(){go(i+1);}
@@ -1072,6 +1172,8 @@ section{padding:88px 0}
   })();
 
   (function(){var h=document.querySelector("header.top");function f(){h.classList.toggle("solid",window.scrollY>40);}window.addEventListener("scroll",f,{passive:true});f();})();
+  }
+  (window.cargarFotos||function(f){f();})(iniciarSitio);
 })();
 </script>
 <script type="importmap">

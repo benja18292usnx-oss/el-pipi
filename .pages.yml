@@ -1,0 +1,74 @@
+# Pages CMS: el dueño solo puede cambiar las fotos de la web.
+# Docs: https://pagescms.org/docs/configuration/
+
+media:
+  - name: fotos
+    label: Fotos
+    input: img/subidas
+    output: img/subidas
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 8MB
+
+content:
+  - name: fotos
+    label: Fotos de la página
+    type: file
+    path: data/fotos.json
+    operations:
+      delete: false
+    fields:
+      - name: portada
+        label: Fotos de portada (las grandes de arriba, que van pasando)
+        description: Tocá una foto para cambiarla. Podés cambiar el orden, agregar fotos nuevas y quitar las que no quieras.
+        type: object
+        list:
+          min: 1
+          max: 8
+          collapsible:
+            collapsed: true
+            summary: '{index}. {descripcion}'
+        fields:
+          - name: foto
+            label: Foto
+            type: image
+            required: true
+          - name: descripcion
+            label: Descripción de la foto
+            description: Contá en pocas palabras qué se ve. Por ejemplo, «Camión levantando un contenedor».
+            type: string
+            required: true
+          - name: texto
+            label: Texto que aparece abajo
+            description: Opcional. Dejalo vacío si no querés ningún texto.
+            type: string
+
+      - name: galeria
+        label: Fotos de la galería
+        description: Tocá una foto para cambiarla. Podés cambiar el orden, agregar fotos nuevas y quitar las que no quieras.
+        type: object
+        list:
+          min: 1
+          max: 40
+          collapsible:
+            collapsed: true
+            summary: '{index}. {descripcion}'
+        fields:
+          - name: foto
+            label: Foto
+            type: image
+            required: true
+          - name: descripcion
+            label: Descripción de la foto
+            description: Contá en pocas palabras qué se ve. También se muestra al agrandar la foto.
+            type: string
+            required: true
+          - name: texto
+            label: Texto que aparece abajo
+            description: Opcional. Dejalo vacío si no querés ningún texto.
+            type: string
+          - name: ancha
+            label: Foto ancha
+            description: Si lo activás, la foto ocupa el doble de ancho en la galería.
+            type: boolean
+            default: false

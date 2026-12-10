@@ -1,0 +1,113 @@
+{
+  "portada": [
+    {
+      "foto": "img/subidas/cliente-dos-contenedores-camion.webp",
+      "descripcion": "Dos contenedores rojos de El Pipi y un camión verde porta-volquetes, bajo un cielo azul",
+      "texto": ""
+    },
+    {
+      "foto": "img/subidas/cliente-camion-levantando.webp",
+      "descripcion": "Camión blanco con brazo verde levantando un contenedor rojo de El Pipi sobre el pasto",
+      "texto": ""
+    },
+    {
+      "foto": "img/subidas/cliente-contenedor-rojo-arboles.webp",
+      "descripcion": "Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla",
+      "texto": ""
+    },
+    {
+      "foto": "img/subidas/cliente-camion-verde.webp",
+      "descripcion": "Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle",
+      "texto": ""
+    },
+    {
+      "foto": "img/subidas/slide-cargadora-1600.webp",
+      "descripcion": "Cargadora frontal amarilla en una obra (imagen ilustrativa)",
+      "texto": "Imagen ilustrativa"
+    },
+    {
+      "foto": "img/subidas/slide-camion-roll-off-1600.webp",
+      "descripcion": "Camión porta-volquetes levantando un contenedor roll-off (imagen ilustrativa)",
+      "texto": "Imagen ilustrativa"
+    },
+    {
+      "foto": "img/subidas/stock-camion-contenedor.webp",
+      "descripcion": "Camión con contenedor rojo en una ruta (imagen ilustrativa)",
+      "texto": "Imagen ilustrativa"
+    }
+  ],
+  "galeria": [
+    {
+      "foto": "img/subidas/cliente-dos-contenedores-camion-720.webp",
+      "descripcion": "Dos contenedores rojos de El Pipi y un camión verde porta-volquetes",
+      "texto": "Dos contenedores y el camión porta-volquetes",
+      "ancha": false
+    },
+    {
+      "foto": "img/subidas/cliente-camion-levantando-800.webp",
+      "descripcion": "Camión blanco con brazo verde levantando un contenedor rojo de El Pipi",
+      "texto": "Camión levantando un contenedor",
+      "ancha": false
+    },
+    {
+      "foto": "img/subidas/cliente-contenedor-rojo-arboles.webp",
+      "descripcion": "Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla",
+      "texto": "Contenedor rojo El Pipi en un terreno arbolado",
+      "ancha": true
+    },
+    {
+      "foto": "img/subidas/cliente-contenedor-frente-casa-800.webp",
+      "descripcion": "Contenedor rojo de El Pipi frente a una casa, durante un trabajo",
+      "texto": "Contenedor frente a una casa",
+      "ancha": false
+    },
+    {
+      "foto": "img/subidas/cliente-camion-verde.webp",
+      "descripcion": "Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle",
+      "texto": "Camión verde porta-volquetes",
+      "ancha": false
+    },
+    {
+      "foto": "img/subidas/cliente-contenedor-azul.webp",
+      "descripcion": "Contenedor azul de El Pipi, número 1",
+      "texto": "Contenedor azul El Pipi",
+      "ancha": false
+    },
+    {
+      "foto": "img/subidas/banner-el-pipi.webp",
+      "descripcion": "Banner de El Pipi: contenedores, porta volquetes, Santa Clara del Mar",
+      "texto": "Banner de El Pipi (captura)",
+      "ancha": true
+    },
+    {
+      "foto": "img/subidas/camion-con-contenedor.webp",
+      "descripcion": "Camión de El Pipi con porta-volquete",
+      "texto": "Camión con porta-volquete",
+      "ancha": false
+    },
+    {
+      "foto": "img/subidas/camiones-taller.webp",
+      "descripcion": "Los camiones de El Pipi en el taller, Santa Clara del Mar",
+      "texto": "La flota en el taller",
+      "ancha": false
+    },
+    {
+      "foto": "img/subidas/camion-porta-volquetes.webp",
+      "descripcion": "Camión porta volquetes con contenedor rojo El Pipi",
+      "texto": "Camión con contenedor El Pipi",
+      "ancha": false
+    },
+    {
+      "foto": "img/subidas/stock-scania-abroll-800.webp",
+      "descripcion": "Camión levantando un contenedor roll-off rojo (imagen ilustrativa)",
+      "texto": "Camión con contenedor roll-off · Imagen ilustrativa",
+      "ancha": true
+    },
+    {
+      "foto": "img/subidas/stock-atego-contenedor-800.webp",
+      "descripcion": "Camión porta-contenedores con contenedor verde (imagen ilustrativa)",
+      "texto": "Camión porta-contenedores · Imagen ilustrativa",
+      "ancha": false
+    }
+  ]
+}
