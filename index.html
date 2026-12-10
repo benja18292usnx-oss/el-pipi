@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contenedores El Pipi | Volquetes y contenedores en Santa Clara del Mar</title>
 <meta name="description" content="Alquiler de contenedores y volquetes, minipala, venta de tierra y excavaciones en Santa Clara del Mar y alrededores. Pedí por WhatsApp.">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%230A0A0A%27/%3E%3Cpath d=%27M8 22h48l-10 26H18z%27 fill=%27%23fff%27/%3E%3Cpath d=%27M8 22h48l-3 7H11z%27 fill=%27%23BFBFBF%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -244,6 +245,119 @@ footer small{display:block;margin-top:12px;opacity:.85;line-height:1.5}
   .pk-result{grid-column:2}
 }
 @media(prefers-reduced-motion:reduce){.pk-model,.pk{transition:none}}
+
+/* ===== Tema oscuro (blanco y negro) ===== */
+:root{
+  --bg:#0A0A0A; --ink:#FFFFFF; --card:#141414; --line:#2A2A2A; --muted:#A6A6A6;
+  --ink-70:#B8B8B8; --ink-12:#2A2A2A; --ink-06:#101010;
+  --face:#5C5C5C; --face-hi:#747474; --face-in:#3A3A3A;
+}
+body{background:var(--bg);color:var(--ink)}
+header.top{background:rgba(10,10,10,.9);border-bottom:1px solid var(--line)}
+#menu{background:var(--bg);border-bottom:1px solid var(--line)}
+#menu a{border-bottom-color:var(--line)}
+:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px rgba(255,255,255,.25)}
+.skip{background:#fff;color:#0A0A0A}
+
+/* botones: primario blanco/negro, secundario negro/borde blanco */
+.btn{border-color:#fff}
+.btn-acc{background:#fff;color:#0A0A0A;box-shadow:none;outline:0}
+.btn-acc:hover{box-shadow:0 0 0 2px #fff, 6px 6px 0 rgba(255,255,255,.25)}
+.btn-acc:active{box-shadow:none}
+.btn-line{background:#0A0A0A;color:#fff;border-color:#fff}
+.btn-line:hover{background:#fff;color:#0A0A0A}
+.btn-acc.on-dark{background:#fff;color:#0A0A0A;border-color:#fff}
+
+/* hero: título enorme */
+#inicio{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.10) 1px,transparent 1.4px) 0 0/22px 22px}
+h1{font-size:clamp(3.4rem,16vw,9.5rem);line-height:.9;letter-spacing:-1px}
+.hero-copy h1 em{background:#fff;color:#0A0A0A}
+.eyebrow{background:transparent;color:#fff;border:1px solid #4A4A4A;padding:6px 10px}
+.lead{color:var(--muted)}
+.chips li{background:transparent;border-color:#4A4A4A;color:#fff}
+.hero-3d .shadow,.pk .pk-shadow{background:radial-gradient(ellipse,rgba(255,255,255,.16),transparent 68%)}
+.hero-photo,.illus,.map{border:1px solid #3A3A3A;box-shadow:none}
+.tag{background:#0A0A0A;color:#fff;border:1px solid #5A5A5A}
+.tag.ill{background:#0A0A0A;color:#fff}
+
+/* tarjetas */
+.card,.size,.tier,.steps li,.list li,.pk,.pk-result{background:var(--card);border:1px solid var(--line);color:#fff}
+.card.on{box-shadow:0 14px 30px rgba(0,0,0,.6)}
+.card .thumb{border-color:#3A3A3A}
+.card .ico{background:#fff;border-color:#fff}
+.card .ico svg{stroke:#0A0A0A}
+.size svg path{fill:#FFFFFF !important;stroke:#FFFFFF}
+.falta{background:transparent;color:#fff;border:1.5px dashed #fff}
+.band{background:#0A0A0A;color:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band p{color:#D0D0D0}
+
+/* precios */
+.tier.t1{background:#fff;color:#0A0A0A;border-color:#fff}
+.tier.t1 small{color:#3A3A3A}
+.tier.t1 .zones a{background:#fff;color:#0A0A0A;border-color:#0A0A0A}
+.tier.t1 .zones a:hover{background:#0A0A0A;color:#fff}
+.tier.t1 .eyebrow{background:#0A0A0A;color:#fff;border-color:#0A0A0A}
+.zones a{background:transparent;color:#fff;border:1px solid #5A5A5A}
+.zones a:hover{background:#fff;color:#0A0A0A}
+.note{color:var(--muted)}
+.steps li::before{background:#fff;color:#0A0A0A;border-color:#fff}
+.rules{background:var(--card);color:#fff;border:1px solid var(--line)}
+.rules h3{color:#fff}
+#como,#contacto{background:#0E0E0E !important}
+
+/* galería */
+.shot{border:1px solid #3A3A3A;background:#141414}
+dialog .x{background:#fff;color:#0A0A0A;border-color:#fff}
+dialog img{border-color:#fff}
+
+/* contacto */
+.list b{color:var(--muted)}
+footer{background:#050505;color:#B8B8B8;border-top:1px solid var(--line)}
+footer a{color:#fff}
+
+/* whatsapp fijo: blanco con ícono negro */
+.wa{background:#fff;color:#0A0A0A;border-color:#fff;box-shadow:0 6px 22px rgba(0,0,0,.6)}
+.wa svg{background:#0A0A0A;fill:#fff}
+.wa::after{border-color:#fff}
+
+/* volquetes 3D: caras gris carbón iluminadas, EL PIPI blanco */
+.f.o{background:var(--face)}
+.f.i{background:var(--face-in)}
+.f.o.front,.f.o.back{background:linear-gradient(180deg,var(--face-hi) 0 76%,#FFFFFF 76% 86%,var(--face) 86%)}
+.f.o.right,.f.o.left{background:linear-gradient(180deg,#6A6A6A,#484848)}
+.f.lbl{color:#fff}
+/* picker: no seleccionado = más apagado, mismo ángulo */
+.picker.has-sel .pk[aria-checked="false"] .pk-model .f.o{background:#3E3E3E}
+.picker.has-sel .pk[aria-checked="false"] .pk-model .f.o.front,.picker.has-sel .pk[aria-checked="false"] .pk-model .f.o.back{background:linear-gradient(180deg,#444 0 76%,#CFCFCF 76% 86%,#3E3E3E 86%)}
+.picker.has-sel .pk[aria-checked="false"] .pk-model .f.o.right,.picker.has-sel .pk[aria-checked="false"] .pk-model .f.o.left{background:linear-gradient(180deg,#484848,#333)}
+.picker.has-sel .pk[aria-checked="false"] .pk-model .f.i{background:#2A2A2A}
+.picker.has-sel .pk[aria-checked="false"] .pk-model .f.lbl{color:#D8D8D8}
+
+/* selector: mismo ángulo 3/4 para todos; el elegido solo se levanta */
+.pk-model,.pk[aria-checked="true"] .pk-model{transform:rotateX(-18deg) rotateY(-32deg) scale(var(--s))}
+.pk[aria-checked="true"] .pk-model{transform:translateY(-8px) rotateX(-18deg) rotateY(-32deg) scale(var(--s))}
+.pk:hover{box-shadow:none;border-color:#5A5A5A}
+.pk[aria-checked="true"]{box-shadow:none;outline:2px solid #fff;outline-offset:-3px;border-color:#fff}
+.pk-check{background:#fff;color:#0A0A0A}
+.pk-zone select{background-color:var(--card);color:#fff;border:1px solid #5A5A5A;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
+.pk-zone select option,.pk-zone select optgroup{background:#141414;color:#fff}
+.pk small{color:var(--muted)}
+
+/* 360: los tres volquetes apilados, cada uno a lo ancho de la pantalla */
+@media(max-width:859px){
+  .pk-row{grid-template-columns:1fr;gap:14px}
+  .pk{min-height:0;padding:6px 10px 16px}
+  .pk-stage{height:220px}
+  .pk b{font-size:1.9rem}
+}
+@media(min-width:860px){
+  .pk[data-name="Chico"]{--s:.24 !important}
+  .pk[data-name="Mediano"]{--s:.31 !important}
+  .pk[data-name="Grande"]{--s:.38 !important}
+  .pk-stage{height:190px}
+}
+
+@media(max-width:859px){#skip3d{margin-left:-30px;margin-top:-170px}}
 </style>
 </head>
 <body>
@@ -302,9 +416,9 @@ footer small{display:block;margin-top:12px;opacity:.85;line-height:1.5}
     <p class="lead rv" style="margin-top:12px">Tocá un volquete y elegí tu zona. Las tres medidas cuestan lo mismo: el valor depende de la zona, por 4 días.</p>
     <div class="picker rv" id="picker">
       <div class="pk-row" role="radiogroup" aria-label="Medida del contenedor">
-        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Chico" data-m3="1 m³" style="--s:.105"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Chico</b><small>1 m³</small></button>
-        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Mediano" data-m3="3 m³" style="--s:.135"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Mediano</b><small>3 m³</small></button>
-        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Grande" data-m3="5 m³" style="--s:.15"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Grande</b><small>5 m³</small></button>
+        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Chico" data-m3="1 m³" style="--s:.46"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Chico</b><small>1 m³</small></button>
+        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Mediano" data-m3="3 m³" style="--s:.62"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Mediano</b><small>3 m³</small></button>
+        <button type="button" class="pk" role="radio" aria-checked="false" data-name="Grande" data-m3="5 m³" style="--s:.76"><span class="pk-check" aria-hidden="true">✓</span><span class="pk-stage"><span class="pk-shadow"></span><span class="pk-model"></span></span><b>Grande</b><small>5 m³</small></button>
       </div>
       <div class="pk-zone">
         <label for="zoneSel">Tu zona</label>
@@ -369,10 +483,10 @@ footer small{display:block;margin-top:12px;opacity:.85;line-height:1.5}
         <p><span class="falta">[FALTA: confirmar que siguen vigentes; el dato viene de una historia de 2019]</span></p>
         <p>Valor: <span class="falta">[FALTA: precio de pozos ciegos]</span></p>
       </article></div>
-      <div class="tilt rv"><article class="card" style="background:var(--ink);color:var(--bg)">
+      <div class="tilt rv"><article class="card">
         <div class="ico" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5h16v11H8l-4 4z"/></svg></div>
         <h3>¿Otro trabajo?</h3>
-        <p style="color:rgba(250,250,246,.86)">Consultá por sus precios y más trabajos. Contanos qué necesitás y te decimos si lo hacemos.</p>
+        <p style="color:var(--muted)">Consultá por sus precios y más trabajos. Contanos qué necesitás y te decimos si lo hacemos.</p>
         <p><a class="btn btn-acc on-dark" style="box-shadow:none;min-height:48px" data-wa href="https://wa.me/5492235409831?text=%C2%A1Hola!%20Vi%20la%20web%20de%20El%20Pipi%20y%20quiero%20consultar%20por%20un%20trabajo.">Consultar por WhatsApp</a></p>
       </article></div>
     </div>
@@ -673,7 +787,7 @@ footer small{display:block;margin-top:12px;opacity:.85;line-height:1.5}
     update();
   })();
   (function(){
-    var fw=document.getElementById("wa"), pk=document.getElementById("pkWa");
+    var fw=document.getElementById("wa"), pk=document.getElementById("elegir");
     if(!fw||!pk||!("IntersectionObserver" in window)) return;
     fw.style.transition="opacity .25s,transform .25s";
     new IntersectionObserver(function(es){var on=es[0].isIntersecting;fw.style.opacity=on?"0":"1";fw.style.transform=on?"translateY(20px)":"";fw.style.pointerEvents=on?"none":"";fw.setAttribute("aria-hidden",on?"true":"false");},{threshold:.2}).observe(pk);
