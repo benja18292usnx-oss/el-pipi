@@ -509,9 +509,12 @@ section{padding:88px 0}
 
 @media(max-width:760px){.wa{padding:6px;gap:0;right:12px;bottom:12px;min-height:0}.wa>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.wa svg{width:46px;height:46px}}
 
-@media(max-width:420px){.slide-dots button{width:13px}.slide-nav{gap:2px}.slide-arrow{width:34px;height:34px}.slide-ui-in{gap:8px}}
+@media(max-width:420px){.slide-dots button{width:8px}.slide-nav{gap:1px}.slide-arrow{width:32px;height:32px}.slide-ui-in{gap:6px}}
 
-.slide.real img{filter:brightness(1.5) contrast(1.06)}
+.slide.flyer img{filter:brightness(1.5) contrast(1.06)}
+.slide-dos img{object-position:50% 58%}
+@media(max-width:760px){.slide-dos img{object-position:0% 60%!important}}
+
 </style>
 </head>
 <body>
@@ -534,15 +537,32 @@ section{padding:88px 0}
 <!-- INICIO -->
 <section id="inicio" class="hero" aria-roledescription="carrusel" aria-label="Maquinaria y contenedores">
   <div class="slides" id="slides">
-    <div class="slide is-active">
+    <div class="slide real is-active slide-dos" data-real="1">
       <picture>
-        <source media="(max-width:760px)" srcset="img/slide-retroexcavadora-800.webp" width="800" height="533">
-        <img src="img/slide-retroexcavadora-1600.webp" alt="Retroexcavadora amarilla cargando tierra en una obra (imagen ilustrativa)" width="1600" height="1066" fetchpriority="high" decoding="async" style="object-position:62% 55%">
+        <source media="(max-width:760px)" srcset="img/cliente-dos-contenedores-camion-720.webp" width="720" height="957">
+        <img src="img/cliente-dos-contenedores-camion.webp" alt="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes, bajo un cielo azul" width="963" height="1280" fetchpriority="high" decoding="async">
       </picture>
     </div>
     <div class="slide real" data-real="1">
       <picture>
+        <source media="(max-width:760px)" srcset="img/cliente-camion-levantando-800.webp" width="800" height="600">
+        <img data-src="img/cliente-camion-levantando.webp" data-src-m="img/cliente-camion-levantando-800.webp" alt="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi sobre el pasto" width="1280" height="960" decoding="async" style="object-position:58% 42%">
+      </picture>
+    </div>
+    <div class="slide real" data-real="1">
+      <picture>
+        <img data-src="img/cliente-contenedor-rojo-arboles.webp" data-src-m="img/cliente-contenedor-rojo-arboles.webp" alt="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla" width="960" height="347" decoding="async" style="object-position:42% 60%">
+      </picture>
+    </div>
+    <div class="slide real flyer" data-real="1">
+      <picture>
         <img data-src="img/cliente-camion-verde.webp" data-src-m="img/cliente-camion-verde.webp" alt="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle" width="459" height="547" decoding="async" style="object-position:50% 45%">
+      </picture>
+    </div>
+    <div class="slide">
+      <picture>
+        <source media="(max-width:760px)" srcset="img/slide-retroexcavadora-800.webp" width="800" height="533">
+        <img data-src="img/slide-retroexcavadora-1600.webp" data-src-m="img/slide-retroexcavadora-800.webp" alt="Retroexcavadora amarilla cargando tierra en una obra (imagen ilustrativa)" width="1600" height="1066" decoding="async" style="object-position:62% 55%">
       </picture>
     </div>
     <div class="slide">
@@ -728,7 +748,7 @@ section{padding:88px 0}
         </ul>
       </div></div>
     </div>
-    <p class="note">Valores informados por El Pipi. <span class="falta">[FALTA: fecha de vigencia de los precios]</span> · <span class="falta">[FALTA: confirmar duración del servicio: 4 días (mensaje del cliente) o 48 hs (flyer)]</span> · ¿Tu barrio no está? Consultá por WhatsApp.</p>
+    <p class="note">Valores informados por El Pipi. Aceptan todos los medios de pago. <span class="falta">[FALTA: fecha de vigencia de los precios]</span> · <span class="falta">[FALTA: confirmar duración del servicio: 4 días (mensaje del cliente) o 48 hs (flyer)]</span> · ¿Tu barrio no está? Consultá por WhatsApp.</p>
   </div>
 </section>
 
@@ -791,12 +811,16 @@ section{padding:88px 0}
   <div class="wrap">
     <span class="eyebrow">Galería</span>
     <h2 class="rv">Trabajos y equipos de El Pipi</h2>
-    <p class="lead rv" style="margin-top:12px">Fotos reales de El Pipi, tomadas de sus flyers y de capturas de sus perfiles. <span class="falta">[FALTA: fotos originales en alta calidad]</span> Tocá una foto para verla grande.</p>
+    <p class="lead rv" style="margin-top:12px">Fotos reales de El Pipi. Tocá una foto para verla grande.</p>
     <div class="gal">
-      <div class="tilt rv wide-wrap"><button data-lb="img/banner-el-pipi.webp" data-cap="Banner de El Pipi: contenedores, porta volquetes, Santa Clara del Mar"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/banner-el-pipi.webp" alt="Banner de Contenedores El Pipi, Santa Clara del Mar, porta volquetes" loading="lazy" width="642" height="355" style="object-fit:contain;background:#fff"><figcaption>Banner de El Pipi (captura)</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/cliente-dos-contenedores-camion.webp" data-cap="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-dos-contenedores-camion-720.webp" alt="Dos contenedores rojos de El Pipi y un camión verde porta-volquetes, bajo un cielo azul" loading="lazy" width="720" height="957" style="object-position:50% 55%"><figcaption>Dos contenedores y el camión porta-volquetes</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/cliente-camion-levantando.webp" data-cap="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-camion-levantando-800.webp" alt="Camión blanco con brazo verde levantando un contenedor rojo de El Pipi sobre el pasto" loading="lazy" width="800" height="600" style="object-position:58% 40%"><figcaption>Camión levantando un contenedor</figcaption></figure></button></div>
+      <div class="tilt rv wide-wrap"><button data-lb="img/cliente-contenedor-rojo-arboles.webp" data-cap="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/cliente-contenedor-rojo-arboles.webp" alt="Contenedor rojo de El Pipi sobre hojas en un terreno arbolado con niebla" loading="lazy" width="960" height="347"><figcaption>Contenedor rojo El Pipi en un terreno arbolado</figcaption></figure></button></div>
+      <div class="tilt rv"><button data-lb="img/cliente-contenedor-frente-casa.webp" data-cap="Contenedor rojo de El Pipi frente a una casa, durante un trabajo"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-contenedor-frente-casa-800.webp" alt="Contenedor rojo de El Pipi frente a una casa gris, durante un trabajo" loading="lazy" width="800" height="602" style="object-position:62% 55%"><figcaption>Contenedor frente a una casa</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/cliente-camion-verde.webp" data-cap="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-camion-verde.webp" alt="Camión verde porta-volquetes de El Pipi levantando un contenedor rojo en una calle" loading="lazy" width="459" height="547"><figcaption>Camión verde porta-volquetes</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/cliente-tierra-excavadora.webp" data-cap="Contenedor rojo de El Pipi cargado con tierra, con una excavadora y un operario detrás"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-tierra-excavadora.webp" alt="Contenedor rojo de El Pipi cargado con tierra, con una excavadora y un operario detrás" loading="lazy" width="242" height="242"><figcaption>Contenedor cargado con tierra</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/cliente-contenedor-azul.webp" data-cap="Contenedor azul de El Pipi, número 1"><figure class="shot card" style="margin:0;padding:0"><img src="img/cliente-contenedor-azul.webp" alt="Contenedor azul de El Pipi, número 1, con el teléfono 155 409831 Santa Clara del Mar" loading="lazy" width="237" height="237"><figcaption>Contenedor azul El Pipi</figcaption></figure></button></div>
+      <div class="tilt rv wide-wrap"><button data-lb="img/banner-el-pipi.webp" data-cap="Banner de El Pipi: contenedores, porta volquetes, Santa Clara del Mar"><figure class="shot wide card" style="margin:0;padding:0"><img src="img/banner-el-pipi.webp" alt="Banner de Contenedores El Pipi, Santa Clara del Mar, porta volquetes" loading="lazy" width="642" height="355" style="object-fit:contain;background:#fff"><figcaption>Banner de El Pipi (captura)</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/minipala-contenedor.webp" data-cap="Minipala cargando un contenedor de El Pipi"><figure class="shot card" style="margin:0;padding:0"><img src="img/minipala-contenedor.webp" alt="Minipala blanca cargando tierra en un contenedor rojo de El Pipi" loading="lazy" width="356" height="473"><figcaption>Minipala cargando un contenedor</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/camion-con-contenedor.webp" data-cap="Camión de El Pipi con porta-volquete"><figure class="shot card" style="margin:0;padding:0"><img src="img/camion-con-contenedor.webp" alt="Camión con porta-volquete y contenedor sobre el pasto" loading="lazy" width="356" height="483"><figcaption>Camión con porta-volquete</figcaption></figure></button></div>
       <div class="tilt rv"><button data-lb="img/camiones-taller.webp" data-cap="Los camiones de El Pipi en el taller, Santa Clara del Mar"><figure class="shot card" style="margin:0;padding:0"><img src="img/camiones-taller.webp" alt="Camiones de la flota en un galpón" loading="lazy" width="900" height="673"><figcaption>La flota en el taller</figcaption></figure></button></div>
@@ -822,6 +846,7 @@ section{padding:88px 0}
         <li><b>Email</b><a href="mailto:sanmiguelguillermo@hotmail.com">sanmiguelguillermo@hotmail.com</a></li>
         <li><b>Instagram</b><a href="https://www.instagram.com/elpipicontenedores/" target="_blank" rel="noopener">@elpipicontenedores</a></li>
         <li><b>Facebook</b><span class="falta">[FALTA: link de Facebook verificado]</span></li>
+        <li><b>Medios de pago</b>Aceptan todos los medios de pago</li>
         <li><b>Zona de trabajo</b>Santa Clara del Mar y alrededores</li>
         <li><b>Dirección</b><span class="falta">[FALTA: dirección exacta]</span></li>
         <li><b>Horario de atención al público</b><span class="falta">[FALTA: horarios más allá de la entrega de lunes a viernes, 8 a 13 hs]</span></li>
